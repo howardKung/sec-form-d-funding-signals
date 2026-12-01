@@ -1,8 +1,8 @@
 {
   "name": "sec-form-d-funding-signals",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "module",
-  "description": "US Startup Funding Signals — SEC Form D API (Zero-PII). Extract newly funded US operating startups directly from official SEC EDGAR XML filings with pooled-fund filtering, funding stage inference, and zero-charge protection.",
+  "description": "US Startup Funding Leads — SEC Form D API (Crunchbase Alternative). Extract newly funded US operating startups 30-90 days before Crunchbase with Clay/Apollo disambiguation keys, pooled-fund filtering, and zero-charge protection.",
   "main": "src/main.js",
   "scripts": {
     "start": "node src/main.js",
@@ -26,9 +26,10 @@
     "buying-signals",
     "revops",
     "clay",
+    "apollo",
     "n8n",
-    "sales-intelligence",
-    "zero-pii"
+    "lead-generation",
+    "sales-intelligence"
   ],
   "license": "MIT"
 }

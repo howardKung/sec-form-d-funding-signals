@@ -3,12 +3,16 @@
   "fields": {},
   "views": {
     "overview": {
-      "title": "US Startup Funding Signals Overview (Zero-PII)",
+      "title": "US Startup Funding Leads Overview",
       "transformation": {
         "fields": [
           "companyName",
-          "issuerStateOrCountry",
+          "cleanBrandStem",
+          "hqCity",
+          "hqState",
           "industryGroupType",
+          "executives",
+          "website",
           "formType",
           "filingDate",
           "dateOfFirstSale",
@@ -25,12 +29,28 @@
             "label": "Company Name",
             "format": "text"
           },
-          "issuerStateOrCountry": {
-            "label": "State / Country",
+          "cleanBrandStem": {
+            "label": "Brand Stem",
+            "format": "text"
+          },
+          "hqCity": {
+            "label": "HQ City",
+            "format": "text"
+          },
+          "hqState": {
+            "label": "HQ State",
             "format": "text"
           },
           "industryGroupType": {
             "label": "Industry Group",
+            "format": "text"
+          },
+          "executives": {
+            "label": "Executives",
+            "format": "array"
+          },
+          "website": {
+            "label": "Website",
             "format": "text"
           },
           "formType": {

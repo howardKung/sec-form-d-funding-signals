@@ -1,8 +1,8 @@
 /**
- * Apify Actor Entrypoint — US Startup Funding Signals — SEC Form D API (Zero-PII).
+ * Apify Actor Entrypoint — US Startup Funding Leads — SEC Form D API (Crunchbase Alternative).
  *
  * Implements strict Pay-Per-Event (PPE) Zero-Charge Protection:
- * - Event name: `funding-signal-extracted` (suggested $10.00 / 1,000 = $0.01/record).
+ * - Event name: `funding-signal-extracted` (suggested $5.00 / 1,000 = $0.005/record).
  * - Charges ONLY per valid matching startup funding record pushed to the dataset.
  * - If 0 filings match user filters, `Actor.charge()` is NEVER called ($0 cost).
  * - Respects user spending limits via `chargeResult.eventChargeLimitReached`.
@@ -26,11 +26,12 @@ try {
     industries = [],
     states = [],
     includeAmendments = true,
+    includeExecutives = true,
     searchQuery = '',
   } = input;
 
   log.info(
-    `Starting SEC Form D Startup Funding extraction (daysBack=${daysBack}, maxResults=${maxResults}, minOfferingUsd=${minOfferingAmountUsd}, excludePooledFunds=${excludePooledInvestmentFunds}).`
+    `Starting SEC Form D Startup Funding extraction (daysBack=${daysBack}, maxResults=${maxResults}, minOfferingUsd=${minOfferingAmountUsd}, excludePooledFunds=${excludePooledInvestmentFunds}, includeExecutives=${includeExecutives}).`
   );
 
   let chargedCount = 0;
@@ -45,6 +46,7 @@ try {
     industries,
     states,
     includeAmendments,
+    includeExecutives,
     searchQuery,
     logger: log,
     onMatch: async (record) => {
@@ -61,8 +63,9 @@ try {
       await Actor.pushData(outputRecord);
       chargedCount += 1;
 
+      const loc = [record.hqCity, record.hqState || 'US'].filter(Boolean).join(', ');
       log.info(
-        `[FUNDED] ${record.companyName} (${record.issuerStateOrCountry || 'US'}) | ${record.industryGroupType} | Offering=$${record.fundingMetrics.totalOfferingAmountUsd ?? 'Indefinite'} | Sold=$${record.fundingMetrics.totalAmountSoldUsd} | Stage=${record.gtmSignals.inferredStage} [CHARGED]`
+        `[FUNDED] ${record.companyName} (${loc}) | ${record.industryGroupType} | Offering=$${record.fundingMetrics.totalOfferingAmountUsd ?? 'Indefinite'} | Sold=$${record.fundingMetrics.totalAmountSoldUsd} | Stage=${record.gtmSignals.inferredStage} | Execs=${record.executives?.length || 0} [CHARGED]`
       );
 
       if (chargeResult?.eventChargeLimitReached) {

@@ -1,0 +1,41 @@
+name: Daily Live SEC Form D Sample Update
+
+on:
+  schedule:
+    # Run every day at 13:00 UTC to publish 10 freshly funded US operating startups
+    - cron: '0 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-daily-sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund || npm install --no-audit --no-fund
+
+      - name: Generate LIVE_DAILY_SAMPLE.md from live SEC EDGAR
+        run: node scripts/update_daily_sample.mjs
+
+      - name: Commit and push updated sample if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet LIVE_DAILY_SAMPLE.md; then
+            echo "No changes to LIVE_DAILY_SAMPLE.md"
+          else
+            git add LIVE_DAILY_SAMPLE.md
+            git commit -m "chore(sample): update daily live SEC Form D startup sample"
+            git push
+          fi

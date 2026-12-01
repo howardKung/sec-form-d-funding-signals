@@ -1,20 +1,95 @@
 {
-  "name": "SEC Form D Newly Funded US Startups -> Slack / Telegram / Google Sheets",
+  "name": "US Startup Funding Leads — SEC Form D Live Preview, Apify Async Polling & AI Outreach",
   "nodes": [
     {
       "parameters": {
-        "content": "## SEC Form D Newly Funded US Startups Automation\n\nCatch freshly funded operating US startups straight from SEC EDGAR Form D filings — weeks before Crunchbase/TechCrunch — with **Pooled VC/Hedge Funds removed**, **Mathematical Zero-PII**, and **Zero-Charge Protection**.\n\n**Setup (2 Minutes):**\n1. Set `APIFY_API_TOKEN`\n2. Set `SLACK_WEBHOOK_URL` or Telegram Bot / Google Sheets credentials\n3. Adjust `minOfferingAmountUsd`, `industries`, or `states`\n\nActor page: https://apify.com/howardkung/sec-form-d-funding-signals",
-        "height": 280,
-        "width": 440,
-        "color": 6
+        "content": "## Zone 1: Triggers & Workflow Config\n\nConfigure your target lookback window, minimum offering threshold (`minOfferingUsd`), and target US states.\n\nBoth **Manual Trigger** (for instant testing) and **Schedule Trigger** (daily 08:00) feed into **Set: Workflow Config**.",
+        "height": 420,
+        "width": 540,
+        "color": 3
       },
-      "id": "note-formd-guide",
-      "name": "Workflow Setup Guide",
+      "id": "sticky-zone-1-config",
+      "name": "Zone 1: Triggers & Config",
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        -380,
-        -60
+        -160,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Zone 2: 0-Key Free SEC Preview Probe (Value Gate)\n\nCalls SEC EDGAR's public EFTS search index directly with a standard `User-Agent` header (no API key required).\n\n**Value Gate Reality Check:** The free index returns raw filing names only — missing offering dollar amounts, industry classifications, `hqCity`/`executives` matching keys, and contains ~70% pooled hedge/PE/VC fund noise.",
+        "height": 420,
+        "width": 540,
+        "color": 5
+      },
+      "id": "sticky-zone-2-probe",
+      "name": "Zone 2: Free SEC Index Preview",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        420,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Zone 3: Production Apify Async Polling\n\n1. Create a native **Header Auth** credential (`httpHeaderAuth`) with Header Name `Authorization` and Value `Bearer YOUR_APIFY_TOKEN`.\n2. Starts the Actor run asynchronously, waits 15s, polls run status, checks `SUCCEEDED`, fetches the clean dataset, and deduplicates by `accessionNumber`.\n3. Any HTTP or non-succeeded failure routes to **Zone 5 (DLQ)**.",
+        "height": 420,
+        "width": 1460,
+        "color": 6
+      },
+      "id": "sticky-zone-3-apify",
+      "name": "Zone 3: Production Apify Async Polling",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1000,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Zone 4: BYOK AI Cold Email & Native CRM/Slack\n\nFilters high-value rounds (`totalOfferingAmountUsd >= minOfferingUsd`), drafts a personalized cold-email opener using `companyName`, `hqCity`, `inferredStage`, and `executives` via your own OpenAI key, then upserts into **Google Sheets** (deduped by `accessionNumber`) and notifies **Slack**.",
+        "height": 620,
+        "width": 1060,
+        "color": 4
+      },
+      "id": "sticky-zone-4-ai-crm",
+      "name": "Zone 4: AI Outreach & Distribution",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2500,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "content": "## Zone 5: Error Handling & DLQ\n\nCaptures Apify HTTP errors or failed/timed-out Actor runs, normalizes error telemetry, and appends rows to the `DLQ_Errors` sheet for safe replay.",
+        "height": 280,
+        "width": 660,
+        "color": 1
+      },
+      "id": "sticky-zone-5-dlq",
+      "name": "Zone 5: Error Handling & DLQ",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        1580,
+        320
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "trigger-manual",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -100,
+        -10
       ]
     },
     {
@@ -29,19 +104,105 @@
           ]
         }
       },
-      "id": "trigger-formd-daily",
-      "name": "Schedule: Daily SEC Form D Scan",
+      "id": "trigger-schedule",
+      "name": "Schedule Trigger",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
       "position": [
-        140,
-        120
+        -100,
+        150
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "cfg-min-offering",
+              "name": "minOfferingUsd",
+              "value": 1000000,
+              "type": "number"
+            },
+            {
+              "id": "cfg-lookback",
+              "name": "lookbackDays",
+              "value": 7,
+              "type": "number"
+            },
+            {
+              "id": "cfg-states",
+              "name": "targetStates",
+              "value": "[\"CA\", \"NY\", \"TX\", \"MA\", \"WA\"]",
+              "type": "array"
+            },
+            {
+              "id": "cfg-max-results",
+              "name": "maxResults",
+              "value": 25,
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "set-workflow-config",
+      "name": "Set: Workflow Config",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        160,
+        70
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "https://efts.sec.gov/LATEST/search-index?forms=D&from=0",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "User-Agent",
+              "value": "SEC-FormD-PreviewProbe/1.0 (ops@example.com)"
+            },
+            {
+              "name": "Accept",
+              "value": "application/json"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 15000
+        }
+      },
+      "id": "http-free-sec-index",
+      "name": "HTTP Request: Free SEC EDGAR Index",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        70
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const response = $input.first().json || {};\nconst hits = Array.isArray(response?.hits?.hits) ? response.hits.hits.slice(0, 10) : [];\nconst config = $('Set: Workflow Config').first().json;\n\nconst previewTop10 = hits.map((hit) => {\n  const src = hit?._source || {};\n  return {\n    rawEntityName: Array.isArray(src.display_names) ? src.display_names[0] : 'Unknown Entity',\n    formType: src.form || 'D',\n    filingDate: src.file_date || null,\n    accessionNumber: src.adsh || null,\n    hasOfferingAmountInFreeIndex: false,\n    hasIndustryInFreeIndex: false,\n    hasExecutivesInFreeIndex: false\n  };\n});\n\nreturn [\n  {\n    json: {\n      totalIndexHits: response?.hits?.total?.value ?? hits.length,\n      previewCount: previewTop10.length,\n      previewTop10,\n      valueGateDiagnostic:\n        'Free SEC EFTS index exposes filing names only: missing offering USD amounts, missing industry groups, missing hqCity/executives Clay keys, and mixed with ~70% pooled hedge/PE/VC funds.',\n      config\n    }\n  }\n];"
+      },
+      "id": "code-inspect-free-sec",
+      "name": "Code: Inspect Free SEC Index (Value Gate)",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        740,
+        70
       ]
     },
     {
       "parameters": {
         "method": "POST",
-        "url": "=https://api.apify.com/v2/acts/howardkung~sec-form-d-funding-signals/run-sync-get-dataset-items?token={{ $env.APIFY_API_TOKEN }}",
+        "url": "https://api.apify.com/v2/acts/howardkung~sec-form-d-funding-signals/runs",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -53,18 +214,146 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"daysBack\": 2,\n  \"maxResults\": 25,\n  \"minOfferingAmountUsd\": 500000,\n  \"minAmountSoldUsd\": 100000,\n  \"excludePooledInvestmentFunds\": true,\n  \"industries\": [\"Technology\", \"Computers\", \"Biotechnology\", \"Health Care\"],\n  \"states\": [],\n  \"includeAmendments\": true\n}",
+        "jsonBody": "={{ JSON.stringify({ daysBack: $json.config.lookbackDays, maxResults: $json.config.maxResults, minOfferingAmountUsd: $json.config.minOfferingUsd, states: $json.config.targetStates, excludePooledInvestmentFunds: true, includeExecutives: true, includeAmendments: true }) }}",
         "options": {
-          "timeout": 120000
+          "timeout": 30000
         }
       },
-      "id": "http-run-formd-actor",
-      "name": "Apify: SEC Form D Funding Signals",
+      "id": "http-apify-start-run",
+      "name": "HTTP Request: Start Apify Actor Run",
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        400,
-        120
+        1060,
+        70
+      ],
+      "onError": "continueErrorOutput",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "apify-header-auth",
+          "name": "Apify Bearer Token (Header Auth)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resume": "timeInterval",
+        "amount": 15,
+        "unit": "seconds"
+      },
+      "id": "wait-15s",
+      "name": "Wait (15s)",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1300,
+        50
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=https://api.apify.com/v2/actor-runs/{{ $json.data.id }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 20000
+        }
+      },
+      "id": "http-apify-poll-status",
+      "name": "HTTP Request: Poll Run Status",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1520,
+        50
+      ],
+      "onError": "continueErrorOutput",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "apify-header-auth",
+          "name": "Apify Bearer Token (Header Auth)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict"
+          },
+          "conditions": [
+            {
+              "id": "cond-run-succeeded",
+              "leftValue": "={{ $json.data.status }}",
+              "rightValue": "SUCCEEDED",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "if-run-succeeded",
+      "name": "IF: Run Succeeded?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2,
+      "position": [
+        1760,
+        50
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=https://api.apify.com/v2/datasets/{{ $json.data.defaultDatasetId }}/items?clean=true&format=json",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "http-apify-fetch-dataset",
+      "name": "HTTP Request: Fetch Dataset Items",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        2000,
+        30
+      ],
+      "onError": "continueErrorOutput",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "apify-header-auth",
+          "name": "Apify Bearer Token (Header Auth)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "removeDuplicates",
+        "compare": "selectedFields",
+        "fieldsToCompare": {
+          "fields": [
+            {
+              "fieldName": "accessionNumber"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "remove-duplicates-accession",
+      "name": "Remove Duplicates",
+      "type": "n8n-nodes-base.removeDuplicates",
+      "typeVersion": 2,
+      "position": [
+        2240,
+        30
       ]
     },
     {
@@ -77,18 +366,9 @@
           },
           "conditions": [
             {
-              "id": "cond-formd-fresh",
-              "leftValue": "={{ $json.gtmSignals?.isFreshFirstSale }}",
-              "rightValue": true,
-              "operator": {
-                "type": "boolean",
-                "operation": "equals"
-              }
-            },
-            {
-              "id": "cond-formd-sold",
-              "leftValue": "={{ $json.fundingMetrics?.totalAmountSoldUsd }}",
-              "rightValue": 250000,
+              "id": "cond-offering-1m",
+              "leftValue": "={{ $json.fundingMetrics?.totalOfferingAmountUsd ?? 0 }}",
+              "rightValue": 1000000,
               "operator": {
                 "type": "number",
                 "operation": "gte"
@@ -99,52 +379,77 @@
         },
         "options": {}
       },
-      "id": "if-formd-high-value",
-      "name": "IF: Fresh Round >= $250K Closed",
-      "type": "n8n-nodes-base.if",
+      "id": "filter-offering-1m",
+      "name": "Filter: Offering >= $1M",
+      "type": "n8n-nodes-base.filter",
       "typeVersion": 2,
       "position": [
-        660,
-        120
+        2560,
+        30
       ]
     },
     {
       "parameters": {
-        "method": "POST",
-        "url": "={{ $env.SLACK_WEBHOOK_URL || 'https://hooks.slack.com/services/REPLACE/ME/WEBHOOK' }}",
-        "sendHeaders": true,
-        "headerParameters": {
-          "parameters": [
-            {
-              "name": "Content-Type",
-              "value": "application/json"
-            }
-          ]
+        "promptType": "define",
+        "text": "=Write a concise, peer-level B2B cold email opener (2-3 sentences max) for a newly funded US startup.\n\nCompany: {{ $json.companyName }}\nBrand Stem: {{ $json.cleanBrandStem }}\nHQ Location: {{ $json.hqCity || 'US' }}, {{ $json.hqState || '' }}\nIndustry: {{ $json.industryGroupType }}\nFunding Stage: {{ $json.gtmSignals?.inferredStage }}\nOffering Amount (USD): {{ $json.fundingMetrics?.totalOfferingAmountUsd }}\nExecutives: {{ JSON.stringify($json.executives || []) }}\n\nAddress the lead executive by first name if present, reference their city and funding milestone naturally, and keep it authentic without buzzwords.",
+        "hasOutputParser": true,
+        "options": {}
+      },
+      "id": "chain-llm-email",
+      "name": "Basic LLM Chain: Draft Cold Email",
+      "type": "@n8n/n8n-nodes-langchain.chainLlm",
+      "typeVersion": 1.5,
+      "position": [
+        2820,
+        30
+      ]
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-4o-mini"
         },
-        "sendBody": true,
-        "specifyBody": "json",
-        "jsonBody": "={\n  \"text\": \":moneybag: *Fresh US Startup Form D Filing:* \" + $json.companyName + \" (\" + $json.issuerStateOrCountry + \")\\n• Industry: \" + $json.industryGroupType + \" | Stage: \" + ($json.gtmSignals?.inferredStage || 'Unknown') + \"\\n• Offering: $\" + ($json.fundingMetrics?.totalOfferingAmountUsd || 0).toLocaleString() + \" | Closed: $\" + ($json.fundingMetrics?.totalAmountSoldUsd || 0).toLocaleString() + \"\\n• Filing Date: \" + $json.filingDate + \"\\n• SEC XML: \" + $json.secFilingUrl\n}",
         "options": {
-          "ignoreResponseCode": true,
-          "timeout": 10000
+          "temperature": 0.4
         }
       },
-      "id": "slack-notify-formd",
-      "name": "Notify Slack: Newly Funded Startup",
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.2,
+      "id": "openai-chat-model",
+      "name": "OpenAI Chat Model",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.2,
       "position": [
-        940,
-        20
+        2760,
+        280
+      ],
+      "credentials": {
+        "openAiApi": {
+          "id": "openai-byok-credential",
+          "name": "OpenAI API (BYOK)"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\n  \"subjectLine\": \"Congrats on the new round at Acme\",\n  \"recipientName\": \"Jane Doe\",\n  \"emailOpener\": \"Hi Jane — saw Acme in San Francisco just closed part of its Series A-B round. Congrats to the team on the momentum.\"\n}"
+      },
+      "id": "structured-output-parser",
+      "name": "Structured Output Parser",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.2,
+      "position": [
+        2980,
+        280
       ]
     },
     {
       "parameters": {
-        "operation": "append",
+        "operation": "appendOrUpdate",
         "documentId": {
           "__rl": true,
           "mode": "id",
-          "value": "={{ $env.GOOGLE_SHEET_ID || 'REPLACE_WITH_GOOGLE_SHEET_ID' }}"
+          "value": "REPLACE_WITH_GOOGLE_SHEET_ID"
         },
         "sheetName": {
           "__rl": true,
@@ -154,78 +459,329 @@
         "columns": {
           "mappingMode": "defineBelow",
           "value": {
-            "companyName": "={{ $json.companyName }}",
-            "state": "={{ $json.issuerStateOrCountry }}",
-            "industry": "={{ $json.industryGroupType }}",
-            "inferredStage": "={{ $json.gtmSignals?.inferredStage }}",
-            "totalOfferingAmountUsd": "={{ $json.fundingMetrics?.totalOfferingAmountUsd }}",
-            "totalAmountSoldUsd": "={{ $json.fundingMetrics?.totalAmountSoldUsd }}",
-            "filingDate": "={{ $json.filingDate }}"
+            "accessionNumber": "={{ $('Filter: Offering >= $1M').item.json.accessionNumber }}",
+            "companyName": "={{ $('Filter: Offering >= $1M').item.json.companyName }}",
+            "cleanBrandStem": "={{ $('Filter: Offering >= $1M').item.json.cleanBrandStem }}",
+            "hqCity": "={{ $('Filter: Offering >= $1M').item.json.hqCity }}",
+            "hqState": "={{ $('Filter: Offering >= $1M').item.json.hqState }}",
+            "industryGroupType": "={{ $('Filter: Offering >= $1M').item.json.industryGroupType }}",
+            "inferredStage": "={{ $('Filter: Offering >= $1M').item.json.gtmSignals?.inferredStage }}",
+            "totalOfferingAmountUsd": "={{ $('Filter: Offering >= $1M').item.json.fundingMetrics?.totalOfferingAmountUsd }}",
+            "totalAmountSoldUsd": "={{ $('Filter: Offering >= $1M').item.json.fundingMetrics?.totalAmountSoldUsd }}",
+            "leadExecutive": "={{ $('Filter: Offering >= $1M').item.json.executives?.[0]?.name || '' }}",
+            "subjectLine": "={{ $json.output?.subjectLine || '' }}",
+            "emailOpener": "={{ $json.output?.emailOpener || '' }}",
+            "filingDate": "={{ $('Filter: Offering >= $1M').item.json.filingDate }}",
+            "secFilingUrl": "={{ $('Filter: Offering >= $1M').item.json.secFilingUrl }}"
+          },
+          "matchingColumns": [
+            "accessionNumber"
+          ]
+        },
+        "options": {}
+      },
+      "id": "google-sheets-upsert",
+      "name": "Google Sheets: Upsert Funded Leads",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        3260,
+        -60
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "google-sheets-oauth2",
+          "name": "Google Sheets OAuth2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "resource": "message",
+        "operation": "post",
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "#gtm-funding-alerts"
+        },
+        "text": "=:moneybag: *New US Startup Funding Lead:* {{ $('Filter: Offering >= $1M').item.json.companyName }} ({{ $('Filter: Offering >= $1M').item.json.hqCity || 'N/A' }}, {{ $('Filter: Offering >= $1M').item.json.hqState }})\n• *Stage & Industry:* {{ $('Filter: Offering >= $1M').item.json.gtmSignals?.inferredStage }} | {{ $('Filter: Offering >= $1M').item.json.industryGroupType }}\n• *Offering / Sold:* ${{ ($('Filter: Offering >= $1M').item.json.fundingMetrics?.totalOfferingAmountUsd || 0).toLocaleString() }} / ${{ ($('Filter: Offering >= $1M').item.json.fundingMetrics?.totalAmountSoldUsd || 0).toLocaleString() }}\n• *Lead Exec:* {{ $('Filter: Offering >= $1M').item.json.executives?.[0]?.name || 'N/A' }} ({{ $('Filter: Offering >= $1M').item.json.executives?.[0]?.roles?.join(', ') || 'Officer' }})\n• *AI Cold Email Opener:* {{ $json.output?.emailOpener }}\n• *SEC Filing:* {{ $('Filter: Offering >= $1M').item.json.secFilingUrl }}",
+        "otherOptions": {}
+      },
+      "id": "slack-notify-channel",
+      "name": "Slack: Notify Sales Channel",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.2,
+      "position": [
+        3260,
+        140
+      ],
+      "credentials": {
+        "slackApi": {
+          "id": "slack-oauth2",
+          "name": "Slack Bot Token"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\nreturn items.map((item) => {\n  const data = item.json || {};\n  const runStatus = data?.data?.status || data?.status || 'HTTP_OR_EXECUTION_ERROR';\n  const runId = data?.data?.id || data?.id || 'N/A';\n  const errorMessage =\n    data?.error?.message ||\n    data?.message ||\n    `Apify workflow step failed or returned non-SUCCEEDED status: ${runStatus}`;\n\n  return {\n    json: {\n      timestamp: new Date().toISOString(),\n      workflowName: 'SEC Form D Startup Funding Leads',\n      runId,\n      runStatus,\n      errorMessage,\n      rawPayload: JSON.stringify(data).slice(0, 1000)\n    }\n  };\n});"
+      },
+      "id": "code-format-error",
+      "name": "Code: Format Error",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1720,
+        440
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "REPLACE_WITH_GOOGLE_SHEET_ID"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "DLQ_Errors"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "timestamp": "={{ $json.timestamp }}",
+            "workflowName": "={{ $json.workflowName }}",
+            "runId": "={{ $json.runId }}",
+            "runStatus": "={{ $json.runStatus }}",
+            "errorMessage": "={{ $json.errorMessage }}",
+            "rawPayload": "={{ $json.rawPayload }}"
           }
         },
         "options": {}
       },
-      "id": "sheets-log-formd",
-      "name": "Google Sheets: Log Funded Startups",
+      "id": "google-sheets-dlq",
+      "name": "Google Sheets: Log DLQ Errors",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
       "position": [
-        940,
-        200
-      ]
-    },
-    {
-      "parameters": {},
-      "id": "noop-formd-skip",
-      "name": "Skip Smaller / Older Filing",
-      "type": "n8n-nodes-base.noOp",
-      "typeVersion": 1,
-      "position": [
-        940,
-        360
-      ]
+        2000,
+        440
+      ],
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "google-sheets-oauth2",
+          "name": "Google Sheets OAuth2"
+        }
+      }
     }
   ],
   "connections": {
-    "Schedule: Daily SEC Form D Scan": {
+    "Manual Trigger": {
       "main": [
         [
           {
-            "node": "Apify: SEC Form D Funding Signals",
+            "node": "Set: Workflow Config",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Apify: SEC Form D Funding Signals": {
+    "Schedule Trigger": {
       "main": [
         [
           {
-            "node": "IF: Fresh Round >= $250K Closed",
+            "node": "Set: Workflow Config",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "IF: Fresh Round >= $250K Closed": {
+    "Set: Workflow Config": {
       "main": [
         [
           {
-            "node": "Notify Slack: Newly Funded Startup",
+            "node": "HTTP Request: Free SEC EDGAR Index",
             "type": "main",
             "index": 0
-          },
+          }
+        ]
+      ]
+    },
+    "HTTP Request: Free SEC EDGAR Index": {
+      "main": [
+        [
           {
-            "node": "Google Sheets: Log Funded Startups",
+            "node": "Code: Inspect Free SEC Index (Value Gate)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code: Inspect Free SEC Index (Value Gate)": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request: Start Apify Actor Run",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request: Start Apify Actor Run": {
+      "main": [
+        [
+          {
+            "node": "Wait (15s)",
             "type": "main",
             "index": 0
           }
         ],
         [
           {
-            "node": "Skip Smaller / Older Filing",
+            "node": "Code: Format Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait (15s)": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request: Poll Run Status",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request: Poll Run Status": {
+      "main": [
+        [
+          {
+            "node": "IF: Run Succeeded?",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Code: Format Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF: Run Succeeded?": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request: Fetch Dataset Items",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Code: Format Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request: Fetch Dataset Items": {
+      "main": [
+        [
+          {
+            "node": "Remove Duplicates",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Code: Format Error",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Remove Duplicates": {
+      "main": [
+        [
+          {
+            "node": "Filter: Offering >= $1M",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter: Offering >= $1M": {
+      "main": [
+        [
+          {
+            "node": "Basic LLM Chain: Draft Cold Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Basic LLM Chain: Draft Cold Email",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Structured Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Basic LLM Chain: Draft Cold Email",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Basic LLM Chain: Draft Cold Email": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets: Upsert Funded Leads",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Slack: Notify Sales Channel",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code: Format Error": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets: Log DLQ Errors",
             "type": "main",
             "index": 0
           }
@@ -237,19 +793,22 @@
   "settings": {
     "executionOrder": "v1"
   },
-  "versionId": "1",
+  "versionId": "2",
   "meta": {
     "templateCredsSetupCompleted": false
   },
   "tags": [
     {
-      "name": "Apify"
-    },
-    {
       "name": "SEC Form D"
     },
     {
       "name": "Startup Funding"
+    },
+    {
+      "name": "Lead Generation"
+    },
+    {
+      "name": "AI SDR"
     }
   ]
 }

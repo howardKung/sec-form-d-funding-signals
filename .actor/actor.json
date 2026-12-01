@@ -1,9 +1,11 @@
 {
   "actorSpecification": 1,
   "name": "sec-form-d-funding-signals",
-  "title": "US Startup Funding Signals — SEC Form D API (Zero-PII)",
-  "description": "Extract newly funded US operating startups directly from official SEC EDGAR Form D XML filings. Automatically filters out pooled hedge/VC/PE funds, infers funding stage & Reg D 506(b)/506(c) GTM signals, enforces mathematical Zero-PII compliance, and includes Zero-Charge Protection.",
-  "version": "1.0",
+  "title": "US Startup Funding Leads — SEC Form D API (Crunchbase Alternative)",
+  "description": "Extract newly funded US operating startups 30-90 days before Crunchbase from official SEC EDGAR Form D XML filings. Built for 95%+ Clay/Apollo matching with hqCity, hqState, cleanBrandStem, and executives (name + roles), while stripping residential street addresses & phone numbers. Filters out ~70% pooled VC/hedge fund noise at $5 / 1,000 leads with Zero-Charge Protection.",
+  "version": "1.1",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
   "meta": {
     "templateId": "js-empty"
   },

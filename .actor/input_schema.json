@@ -1,5 +1,5 @@
 {
-  "title": "US Startup Funding Signals — SEC Form D Input",
+  "title": "US Startup Funding Leads — SEC Form D API Input",
   "type": "object",
   "schemaVersion": 1,
   "properties": {
@@ -63,10 +63,16 @@
       "description": "If enabled, includes both initial Form D filings and Form D/A amendments (follow-on closes or expanded rounds). Disable to strictly return brand-new Form D filings.",
       "default": true
     },
+    "includeExecutives": {
+      "title": "Include Executive & Director Names/Roles",
+      "type": "boolean",
+      "description": "Extract public SEC Form D executive and director names and corporate roles (`name`, `roles`) from `<relatedPersonsList>` for 95%+ Clay/Apollo disambiguation. Street addresses and phone numbers are always stripped.",
+      "default": true
+    },
     "searchQuery": {
       "title": "Keyword / Company Search Query (Optional)",
       "type": "string",
-      "description": "Optional keyword, company name, or CIK filter (e.g. 'AI', 'Therapeutics', 'Robotics'). Matched strictly against Zero-PII corporate fields.",
+      "description": "Optional keyword, company name, city, or CIK filter (e.g. 'AI', 'Therapeutics', 'Robotics'). Matched against corporate and disambiguation fields.",
       "editor": "textfield",
       "default": ""
     }

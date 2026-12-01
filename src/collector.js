@@ -4,7 +4,7 @@
  * Combines SEC EDGAR EFTS JSON search-index discovery with Form D XML parsing:
  * 1. Pre-filters EFTS index hits (pooled 3C funds, form D/A amendments, state codes)
  *    before downloading XMLs — cutting unnecessary HTTP calls by ~65-80%.
- * 2. Parses raw Form D XML through the 3-layer Zero-PII parser.
+ * 2. Parses raw Form D XML into Clay/Apollo-ready disambiguation composite keys (with street addresses & phones stripped).
  * 3. Applies exact corporate filters (`excludePooledInvestmentFunds`, `minOfferingAmountUsd`,
  *    `minAmountSoldUsd`, `industries`, `states`, `includeAmendments`, `searchQuery`).
  */
@@ -56,8 +56,7 @@ export function matchesStateFilter(issuerStateOrCountry, states) {
 }
 
 /**
- * Side-channel-safe searchQuery filter: matches strictly against Zero-PII corporate fields
- * so searching an individual's name or address NEVER returns a hit.
+ * Corporate searchQuery filter: matches strictly against corporate & disambiguation fields.
  */
 export function matchesCorporateSearchQuery(record, searchQuery) {
   const query = String(searchQuery || '').trim().toLowerCase();
@@ -65,6 +64,9 @@ export function matchesCorporateSearchQuery(record, searchQuery) {
 
   const haystack = [
     record.companyName,
+    record.cleanBrandStem,
+    record.hqCity,
+    record.hqState,
     record.cik,
     record.cik ? record.cik.replace(/^0+/, '') : '',
     record.industryGroupType,
@@ -94,6 +96,7 @@ export async function collectStartupFundingSignals(options = {}) {
     industries = [],
     states = [],
     includeAmendments = true,
+    includeExecutives = true,
     searchQuery = '',
     maxXmlInspections,
     onMatch,
@@ -222,6 +225,7 @@ export async function collectStartupFundingSignals(options = {}) {
           accessionNumber,
           secFilingUrl,
           eftsFormType: eftsForm,
+          includeExecutives,
           referenceDate,
         });
 
