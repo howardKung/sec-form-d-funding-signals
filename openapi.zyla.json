@@ -1,0 +1,58 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "SEC Form D Startup Funding Signals API",
+    "version": "1.0.0",
+    "description": "Real-time US operating startup funding leads extracted from official SEC EDGAR Form D filings (US Federal Public Domain, 17 U.S.C. § 105). Automatically excludes ~70% pooled investment/hedge fund noise and outputs Clay/Apollo-ready disambiguation keys (cleanBrandStem, hqCity, hqState, executives) with residential addresses & phone numbers stripped."
+  },
+  "paths": {
+    "/v1/sec/form-d": {
+      "get": {
+        "summary": "Get recent US operating startup Form D filings",
+        "parameters": [
+          {
+            "name": "daysBack",
+            "in": "query",
+            "schema": { "type": "integer", "default": 7, "minimum": 1, "maximum": 30 },
+            "description": "Number of days to look back (1-30)."
+          },
+          {
+            "name": "maxResults",
+            "in": "query",
+            "schema": { "type": "integer", "default": 15, "minimum": 1, "maximum": 50 },
+            "description": "Maximum number of operating startups to return (1-50)."
+          },
+          {
+            "name": "minOfferingAmountUsd",
+            "in": "query",
+            "schema": { "type": "integer", "default": 100000, "minimum": 0 },
+            "description": "Minimum total offering amount in USD."
+          },
+          {
+            "name": "industries",
+            "in": "query",
+            "schema": { "type": "string" },
+            "description": "Comma-separated industry filters (e.g., Technology,Biotechnology)."
+          },
+          {
+            "name": "states",
+            "in": "query",
+            "schema": { "type": "string" },
+            "description": "Comma-separated 2-letter US state codes (e.g., CA,NY,TX)."
+          },
+          {
+            "name": "excludePooledInvestmentFunds",
+            "in": "query",
+            "schema": { "type": "boolean", "default": true },
+            "description": "Exclude pooled investment funds (hedge/PE/syndicates)."
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Structured list of recently funded US operating startups"
+          }
+        }
+      }
+    }
+  }
+}
