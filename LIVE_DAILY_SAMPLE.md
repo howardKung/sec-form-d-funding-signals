@@ -2,22 +2,22 @@
 
 Auto-updated daily at **13:00 UTC** via GitHub Actions directly from official **SEC EDGAR Form D XML filings** (pooled hedge, VC, and private equity funds automatically excluded).
 
-- **Last Updated:** `2026-12-06 21:08:46 UTC`
-- **Scan Window:** `2026-11-22` to `2026-12-06`
-- **SEC Index Hits Scanned:** `2,219` | **Pooled Funds Excluded:** `15` | **Live Operating Startups Shown:** `10`
+- **Last Updated:** `2026-12-08 02:50:00 UTC`
+- **Scan Window:** `2026-11-24` to `2026-12-08`
+- **SEC Index Hits Scanned:** `2,193` | **Pooled Funds Excluded:** `27` | **Live Operating Startups Shown:** `10`
 
 | # | Company (SEC XML) | Clay Brand Stem | HQ Location | Industry | Stage | Offering (USD) | Sold (USD) | Key Executive(s) | Filing Date |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| 1 | [BigRiver Systems, Inc.](https://www.sec.gov/Archives/edgar/data/2168683/000216868326000001/primary_doc.xml) | `BigRiver Systems` | Van Nuys, CA | Other Health Care | Series A-B | $10,000,000 | $2,000,000 | Jason DeLand (Executive Officer); Carissa Davino (Director) | 2026-12-04 |
-| 2 | [Plexera Networks, Inc](https://www.sec.gov/Archives/edgar/data/2168634/000216863426000001/primary_doc.xml) | `Plexera Networks` | Frisco, TX | Telecommunications | Pre-Seed / Seed | $1,000,000 | $150,000 | Daniel James Person (Executive Officer); Gary Christopher Wood (Executive Officer) | 2026-12-04 |
-| 3 | [PacePoint Medical Inc.](https://www.sec.gov/Archives/edgar/data/2168588/000216858826000001/primary_doc.xml) | `PacePoint Medical` | Petaluma, CA | Other Health Care | Series A-B | $8,125,000 | $5,820,000 | David Victor Daniels (Executive Officer); Lane Melchor (Director) | 2026-12-04 |
-| 4 | [Mankato Multifamily Fund LLC](https://www.sec.gov/Archives/edgar/data/2168482/000216848226000001/primary_doc.xml) | `Mankato Multifamily Fund` | Burnsville, MN | Other Real Estate | Pre-Seed / Seed | $3,000,000 | $2,881,080 | Lonnie L. Provencher (Executive Officer); Eric J. Simmer (Executive Officer) | 2026-12-04 |
-| 5 | [Baseline Quantum, Inc.](https://www.sec.gov/Archives/edgar/data/2168447/000216844726000001/primary_doc.xml) | `Baseline Quantum` | Boulder, CO | Other Technology | Pre-Seed / Seed | $750,000 | $85,000 | Randall Ball (Executive Officer) | 2026-12-04 |
-| 6 | [EDGEBOT Corp](https://www.sec.gov/Archives/edgar/data/2168418/000216841826000001/primary_doc.xml) | `EDGEBOT` | Bothell, WA | Other Technology | Pre-Seed / Seed | $1,500,000 | $400,000 | Tarek Ayna (Executive Officer) | 2026-12-04 |
-| 7 | [Clarus Labs, Inc.](https://www.sec.gov/Archives/edgar/data/2168402/000216840226000001/primary_doc.xml) | `Clarus` | Vicksburg, MS | Other Technology | Pre-Seed / Seed | $400,000 | $25,000 | Max Christian Wamsley (Executive Officer) | 2026-12-04 |
-| 8 | [HHP Rifle LandCo Investors LLC](https://www.sec.gov/Archives/edgar/data/2168399/000216839926000001/primary_doc.xml) | `HHP Rifle LandCo Investors` | Aspen, CO | Other Real Estate | Pre-Seed / Seed | $2,385,000 | $2,185,000 | Grady Alexander Lenkin (Executive Officer) | 2026-12-04 |
-| 9 | [Three Sticks Fund I, LP](https://www.sec.gov/Archives/edgar/data/2168359/000216835926000001/primary_doc.xml) | `Three Sticks Fund I` | Houston, TX | Other | Pre-Seed / Seed | Indefinite | $300,000 | Thomas R. Sandoz III (Executive Officer) | 2026-12-04 |
-| 10 | [Slice House Franchising, LLC](https://www.sec.gov/Archives/edgar/data/2168212/000216821226000001/primary_doc.xml) | `Slice House Franchising` | Henderson, NV | Restaurants | Series A-B | $9,333,000 | $0 | TREVOR HEWITT (Executive Officer); GEORGE KARPATY (Executive Officer) | 2026-12-04 |
+| 1 | [Frontier Pharma, Inc.](https://www.sec.gov/Archives/edgar/data/2168827/000216882726000001/primary_doc.xml) | `Frontier Pharma` | Lake Forest, IL | Pharmaceuticals | Series A-B | $19,996,470 | $12,996,478 | Michael M. Burke (Executive Officer); Suprotik Basu (Director) | 2026-12-07 |
+| 2 | [MBW Technologies, LLC](https://www.sec.gov/Archives/edgar/data/2168800/000216880026000001/primary_doc.xml) | `MBW Technologies` | Barrington, IL | Other Technology | Series A-B | $4,000,000 | $285,000 | Eduardo Guntin (Executive Officer); Andrew Gust (Executive Officer) | 2026-12-07 |
+| 3 | [I5S CPI Apollo Vista US Fund, LP](https://www.sec.gov/Archives/edgar/data/2168773/000216877326000001/primary_doc.xml) | `I5S CPI Apollo Vista US Fund` | Prosper, TX | Residential | Series A-B | $7,000,000 | $0 | August Biniaz (Executive Officer); Ava Benesocky (Executive Officer) | 2026-12-07 |
+| 4 | [Atlas Fusion Inc.](https://www.sec.gov/Archives/edgar/data/2168752/000216875226000001/primary_doc.xml) | `Atlas Fusion` | Seattle, WA | Other Technology | Series A-B | $6,907,299 | $6,907,275 | Joshua Flygare (Executive Officer); Joshua Chapman (Director) | 2026-12-07 |
+| 5 | [INVMW Heritage Place Investor LLC](https://www.sec.gov/Archives/edgar/data/2168734/000216873426000001/primary_doc.xml) | `INVMW Heritage Place Investor` | Detroit, MI | Residential | Pre-Seed / Seed | $600,000 | $600,000 | John Pettinger (Executive Officer) | 2026-12-07 |
+| 6 | [Boozy Blocks LLC](https://www.sec.gov/Archives/edgar/data/2168688/000216868826000001/primary_doc.xml) | `Boozy Blocks` | New Canaan, CT | Other | Pre-Seed / Seed | $550,000 | $150,000 | Hunter Essex (Executive Officer); Rachel Friedbert (Director) | 2026-12-07 |
+| 7 | [Intelligent Talking Dog LLC](https://www.sec.gov/Archives/edgar/data/2168570/000216857026000001/primary_doc.xml) | `Intelligent Talking Dog` | Springfield, PA | Other | Pre-Seed / Seed | $3,000,000 | $0 | Alexander Reinhard (Executive Officer); Maxwell Morgan (Director) | 2026-12-07 |
+| 8 | [Kivanti, Inc.](https://www.sec.gov/Archives/edgar/data/2168462/000216846226000001/primary_doc.xml) | `Kivanti` | Los Altos, CA | Computers | Pre-Seed / Seed | $1,500,000 | $1,500,000 | Noam Geri (Executive Officer); Zvi Reznic (Executive Officer) | 2026-12-07 |
+| 9 | [Nox Metals Inc.](https://www.sec.gov/Archives/edgar/data/2168056/000216805626000001/primary_doc.xml) | `Nox Metals` | Ferndale, MI | Other Technology | Growth / Late | $41,161,401 | $26,156,401 | Zane Hengsperger (Executive Officer); Adrian Mag (Executive Officer) | 2026-12-07 |
+| 10 | [Internet Racing League, Inc.](https://www.sec.gov/Archives/edgar/data/2167886/000216788626000001/primary_doc.xml) | `Internet Racing League` | Miami, FL | Other | Pre-Seed / Seed | $3,000,000 | $50,000 | Trevor Anthony McCaughey (Executive Officer); Kainoa Matthew Henry (Executive Officer) | 2026-12-07 |
 
 > **Note on Clay/Apollo Disambiguation:** Every record includes `cleanBrandStem`, `hqCity`, `hqState`, and public `executives` (`name` + `roles`) with residential street addresses and phone numbers stripped. `website` is deterministically set to `null` (never guessed) so enrichment waterfalls achieve 95%+ precision.
 
