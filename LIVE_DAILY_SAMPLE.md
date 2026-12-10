@@ -2,22 +2,22 @@
 
 Auto-updated daily at **13:00 UTC** via GitHub Actions directly from official **SEC EDGAR Form D XML filings** (pooled hedge, VC, and private equity funds automatically excluded).
 
-- **Last Updated:** `2026-12-08 23:57:50 UTC`
-- **Scan Window:** `2026-11-24` to `2026-12-08`
-- **SEC Index Hits Scanned:** `2,486` | **Pooled Funds Excluded:** `5` | **Live Operating Startups Shown:** `10`
+- **Last Updated:** `2026-12-10 03:59:38 UTC`
+- **Scan Window:** `2026-11-26` to `2026-12-10`
+- **SEC Index Hits Scanned:** `2,158` | **Pooled Funds Excluded:** `10` | **Live Operating Startups Shown:** `10`
 
 | # | Company (SEC XML) | Clay Brand Stem | HQ Location | Industry | Stage | Offering (USD) | Sold (USD) | Key Executive(s) | Filing Date |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| 1 | [MV Partners, LLC](https://www.sec.gov/Archives/edgar/data/2169108/000216910826000001/primary_doc.xml) | `MV Partners` | Vancouver, WA | Residential | Pre-Seed / Seed | $1,360,692 | $1,360,692 | Jonathan J Bond (Executive Officer); Jacob D Bond (Executive Officer) | 2026-12-08 |
-| 2 | [Lautenschlager Strategic Capital, LLC](https://www.sec.gov/Archives/edgar/data/2169104/000216910426000001/primary_doc.xml) | `Lautenschlager Strategic Capital` | Great Falls, MT | Investing | Pre-Seed / Seed | $300,000 | $300,000 | James Lautenschlager (Director) | 2026-12-08 |
-| 3 | [3851 Stirling Holdings LLLP](https://www.sec.gov/Archives/edgar/data/2169073/000216907326000001/primary_doc.xml) | `3851 Stirling Holdings LLLP` | Hollywood, FL | Commercial | Series A-B | $9,800,000 | $9,800,000 | Guy Arie Levintin (Executive Officer); Sharon Abraham Sharaby (Executive Officer) | 2026-12-08 |
-| 4 | [SemGrav Inc.](https://www.sec.gov/Archives/edgar/data/2169048/000216904826000002/primary_doc.xml) | `SemGrav` | Austin, TX | Other Technology | Pre-Seed / Seed | $1,500,000 | $300,000 | Christophor Ryan Sharkey (Executive Officer); Glenn Curtis Siemens (Executive Officer) | 2026-12-08 |
-| 5 | [Albany Road-Kennebunk Investor LLC](https://www.sec.gov/Archives/edgar/data/2169034/000216903426000001/primary_doc.xml) | `Albany Road-Kennebunk Investor` | Dedham, MA | Commercial | Series A-B | $10,972,500 | $10,972,500 | Christopher Knisley (Executive Officer); Albany Road-Kennebunk Manager LLC (Executive Officer) | 2026-12-08 |
-| 6 | [Wraggemamma, LLC](https://www.sec.gov/Archives/edgar/data/2169026/000216902626000001/primary_doc.xml) | `Wraggemamma` | Mahwah, NJ | Other | Series A-B | $4,400,000 | $4,400,000 | Sarah Wragge (Executive Officer) | 2026-12-08 |
-| 7 | [Velatur Inc.](https://www.sec.gov/Archives/edgar/data/2169009/000216900926000001/primary_doc.xml) | `Velatur` | Vienna, VA | Other Technology | Series A-B | $12,000,000 | $12,000,000 | Christopher Ryan Sink (Executive Officer); Eric Lee Statzer (Executive Officer) | 2026-12-08 |
-| 8 | [CC-Mountain View MHC, LLC](https://www.sec.gov/Archives/edgar/data/2169003/000216900326000001/primary_doc.xml) | `CC-Mountain View MHC` | Vancouver, WA | Residential | Pre-Seed / Seed | $2,778,000 | $2,778,000 | Jonathan J Bond (Executive Officer); Jacob D Bond (Executive Officer) | 2026-12-08 |
-| 9 | [CBA PE SPV Series 1](https://www.sec.gov/Archives/edgar/data/2168998/000216899826000001/primary_doc.xml) | `CBA PE SPV Series 1` | Westport, CT | Investing | Series A-B | $5,000,000 | $2,050,000 | Mark Paul DuPont (Executive Officer); James Andrew Betzig (Executive Officer) | 2026-12-08 |
-| 10 | [Map Marketing & Consulting](https://www.sec.gov/Archives/edgar/data/2168967/000216896726000001/primary_doc.xml) | `Map Marketing & Consulting` | Beverly Hills, CA | Business Services | Pre-Seed / Seed | $377,744 | $0 | Michael Allen Palmer (Executive Officer) | 2026-12-08 |
+| 1 | [San Diego Angel Conference Fund VIII, LLC](https://www.sec.gov/Archives/edgar/data/2169588/000216958826000001/primary_doc.xml) | `San Diego Angel Conference Fund VIII` | San Diego, CA | Investing | Pre-Seed / Seed | $346,500 | $346,500 | Neal Brandon Bloom (Executive Officer) | 2026-12-09 |
+| 2 | [Observity, Inc.](https://www.sec.gov/Archives/edgar/data/2169526/000216952626000001/primary_doc.xml) | `Observity` | Brambleton, VA | Other Technology | Pre-Seed / Seed | $2,000,000 | $100,000 | Pawan Kumar Nallan Chakravartula (Executive Officer); Trey Parker Brundige (Executive Officer) | 2026-12-09 |
+| 3 | [JONAIncorporated](https://www.sec.gov/Archives/edgar/data/2169412/000216941226000001/primary_doc.xml) | `JONAIncorporated` | Indianapolis, IN | Other | Pre-Seed / Seed | $500,000 | $150,000 | John Mitchell Shackle (Executive Officer) | 2026-12-09 |
+| 4 | [Growing Together LLC](https://www.sec.gov/Archives/edgar/data/2169402/000216940226000001/primary_doc.xml) | `Growing Together` | Alpharetta, GA | Other | Pre-Seed / Seed | $300,000 | $100,000 | Shaina Azam (Executive Officer); Sherezad Rehmann (Executive Officer) | 2026-12-09 |
+| 5 | [FarmTogether Ventura Grove LLC](https://www.sec.gov/Archives/edgar/data/2169297/000216929726000001/primary_doc.xml) | `FarmTogether Ventura Grove` | Claymont, DE | Other Real Estate | Series A-B | $5,279,940 | $3,745,000 | David Gould (Executive Officer) | 2026-12-09 |
+| 6 | [Cimpleit Technologies Inc.](https://www.sec.gov/Archives/edgar/data/2169222/000216922226000001/primary_doc.xml) | `Cimpleit Technologies` | Frisco, TX | Other Technology | Pre-Seed / Seed | $300,000 | $300,000 | Phani Chaitanya Tammineedi (Executive Officer) | 2026-12-09 |
+| 7 | [Wear Kinn, Inc.](https://www.sec.gov/Archives/edgar/data/2169194/000216919426000001/primary_doc.xml) | `Wear Kinn` | Chester, NJ | Retailing | Pre-Seed / Seed | $230,000 | $110,000 | Case Patrick Robbins (Executive Officer) | 2026-12-09 |
+| 8 | [Dotly, Inc.](https://www.sec.gov/Archives/edgar/data/2169083/000216908326000001/primary_doc.xml) | `Dotly` | St. Cloud, MN | Other Technology | Pre-Seed / Seed | $1,500,000 | $499,997 | Anthony Walker (Executive Officer) | 2026-12-09 |
+| 9 | [Rhetoric Intelligence, Inc.](https://www.sec.gov/Archives/edgar/data/2169040/000216904026000001/primary_doc.xml) | `Rhetoric Intelligence` | Seoul, M5 | Other Technology | Pre-Seed / Seed | $160,000 | $160,000 | Donghwan Ji (Executive Officer); Junseo Park (Executive Officer) | 2026-12-09 |
+| 10 | [Map Marketing & Consulting](https://www.sec.gov/Archives/edgar/data/2168967/000216896726000002/primary_doc.xml) | `Map Marketing & Consulting` | Beverly Hills, CA | Business Services | Pre-Seed / Seed | $377,744 | $0 | Michael Allen Palmer (Executive Officer) | 2026-12-09 |
 
 > **Note on Clay/Apollo Disambiguation:** Every record includes `cleanBrandStem`, `hqCity`, `hqState`, and public `executives` (`name` + `roles`) with residential street addresses and phone numbers stripped. `website` is deterministically set to `null` (never guessed) so enrichment waterfalls achieve 95%+ precision.
 
