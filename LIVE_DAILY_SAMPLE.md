@@ -2,22 +2,22 @@
 
 Auto-updated daily at **13:00 UTC** via GitHub Actions directly from official **SEC EDGAR Form D XML filings** (pooled hedge, VC, and private equity funds automatically excluded).
 
-- **Last Updated:** `2026-12-14 04:13:03 UTC`
-- **Scan Window:** `2026-11-30` to `2026-12-14`
-- **SEC Index Hits Scanned:** `2,543` | **Pooled Funds Excluded:** `12` | **Live Operating Startups Shown:** `10`
+- **Last Updated:** `2026-12-15 10:39:15 UTC`
+- **Scan Window:** `2026-12-01` to `2026-12-15`
+- **SEC Index Hits Scanned:** `2,668` | **Pooled Funds Excluded:** `35` | **Live Operating Startups Shown:** `10`
 
 | # | Company (SEC XML) | Clay Brand Stem | HQ Location | Industry | Stage | Offering (USD) | Sold (USD) | Key Executive(s) | Filing Date |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| 1 | [NP Grandshire Estates Investors LLC](https://www.sec.gov/Archives/edgar/data/2169969/000216996926000001/primary_doc.xml) | `NP Grandshire Estates Investors` | Bloomfield Hills, MI | Residential | Series A-B | Indefinite | $10,122,900 | Jordan Nodel (Executive Officer) | 2026-12-11 |
-| 2 | [Linchpin Dogwood LLC](https://www.sec.gov/Archives/edgar/data/2169968/000216996826000001/primary_doc.xml) | `Linchpin Dogwood` | Humble, TX | Commercial | Pre-Seed / Seed | $900,000 | $0 | Joe Clark (Executive Officer) | 2026-12-11 |
-| 3 | [Akademia Master Minds LLC](https://www.sec.gov/Archives/edgar/data/2169962/000216996226000001/primary_doc.xml) | `Akademia Master Minds` | Bradenton, FL | Other | Pre-Seed / Seed | Indefinite | $200,000 | Janjay Gehndyu (Executive Officer) | 2026-12-11 |
-| 4 | [Epic Ski Lakes, LLC](https://www.sec.gov/Archives/edgar/data/2169959/000216995926000001/primary_doc.xml) | `Epic Ski Lakes` | Meridian, ID | Other | Pre-Seed / Seed | $1,013,800 | $1,013,800 | Richard D Jarvis II (Executive Officer) | 2026-12-11 |
-| 5 | [Realty Force Technologies, Inc.](https://www.sec.gov/Archives/edgar/data/2169943/000216994326000001/primary_doc.xml) | `Realty Force Technologies` | Denver, CO | Other Technology | Pre-Seed / Seed | $600,000 | $300,000 | Chad Sellers (Executive Officer) | 2026-12-11 |
-| 6 | [Talos Dataworks, Inc.](https://www.sec.gov/Archives/edgar/data/2169935/000216993526000001/primary_doc.xml) | `Talos Dataworks` | Herriman, UT | Other Technology | Pre-Seed / Seed | $500,000 | $101,000 | Wyatt Lloyd Searle (Executive Officer); Tanner James King (Executive Officer) | 2026-12-11 |
-| 7 | [Stemonds Inc.](https://www.sec.gov/Archives/edgar/data/2169814/000216981426000001/primary_doc.xml) | `Stemonds` | Irvine, CA | Other Technology | Series A-B | $10,000,000 | $7,300,000 | Xiudong Li (Executive Officer) | 2026-12-11 |
-| 8 | [HB Queso, LP](https://www.sec.gov/Archives/edgar/data/2169792/000216979226000001/primary_doc.xml) | `HB Queso` | Los Angeles, CA | Restaurants | Series A-B | $5,000,000 | $337,500 | Jon Mendis (Executive Officer) | 2026-12-11 |
-| 9 | [JLLX Industrial Portfolio 2, DST](https://www.sec.gov/Archives/edgar/data/2169680/000216968026000002/primary_doc.xml) | `JLLX Industrial Portfolio 2, DST` | Chicago, IL | Other Real Estate | Growth / Late | $129,284,172 | $15,994,660 | [none] JLL Exchange TRS, LLC (Promoter); [none] LaSalle Investment Management, Inc. (Promoter) | 2026-12-11 |
-| 10 | [Tuttle Apartments I, LLC](https://www.sec.gov/Archives/edgar/data/2169661/000216966126000001/primary_doc.xml) | `Tuttle Apartments I` | Columbus, OH | Residential | Series A-B | $15,250,000 | $15,250,000 | Paul Brent Wrightsel (Executive Officer) | 2026-12-11 |
+| 1 | [Idaho Opportunity Fund, LLC](https://www.sec.gov/Archives/edgar/data/2170242/000217024226000001/primary_doc.xml) | `Idaho Opportunity Fund` | Issaquah, WA | REITS and Finance | Pre-Seed / Seed | $1,675,000 | $575,000 | Kurt Ursich (Executive Officer); Jeromy Salvesen (Executive Officer) | 2026-12-14 |
+| 2 | [Gulf Breeze New Day Partners, LLC](https://www.sec.gov/Archives/edgar/data/2170203/000217020326000001/primary_doc.xml) | `Gulf Breeze New Day Partners` | Birmingham, AL | Other Real Estate | Pre-Seed / Seed | $2,550,426 | $2,550,426 | Robert B. Crumpton, III (Executive Officer); Jason W. Bailey (Executive Officer) | 2026-12-14 |
+| 3 | [Stout Park LLC](https://www.sec.gov/Archives/edgar/data/2170166/000217016626000001/primary_doc.xml) | `Stout Park` | New York, NY | Restaurants | Pre-Seed / Seed | $2,000,000 | $500,000 | MNGSR LLC (Director); MARTIN WHELAN (Executive Officer) | 2026-12-14 |
+| 4 | [CB DAB Holdco, LLC](https://www.sec.gov/Archives/edgar/data/2170041/000217004126000001/primary_doc.xml) | `CB DAB Holdco` | Birmingham, AL | Other Real Estate | Series A-B | Indefinite | $6,453,920 | Canvasback Small Bay Management, LLC (Executive Officer); David R. Nelson, Jr. (Executive Officer) | 2026-12-14 |
+| 5 | [Cypressbrook CAC Partners 2 LP](https://www.sec.gov/Archives/edgar/data/2169996/000216999626000001/primary_doc.xml) | `Cypressbrook CAC Partners 2` | Spring, TX | Residential | Series A-B | $8,977,500 | $8,977,500 | Michael E Novelli (Executive Officer) | 2026-12-14 |
+| 6 | [Nevermore UK Production Ltd Liability Co](https://www.sec.gov/Archives/edgar/data/2169986/000216998626000001/primary_doc.xml) | `Nevermore UK Production Ltd Liability` | New York, NY | Other | Pre-Seed / Seed | $760,000 | $0 | Michelle Kilburg Reedy (Executive Officer) | 2026-12-14 |
+| 7 | [WALNUT CREEK BUNGALOWS, LLC](https://www.sec.gov/Archives/edgar/data/2169941/000216994126000001/primary_doc.xml) | `WALNUT CREEK BUNGALOWS` | Corona, CA | Residential | Series A-B | $7,300,000 | $7,300,000 | Michael C Van Daele (Executive Officer) | 2026-12-14 |
+| 8 | [Veriti Intelligence, Inc](https://www.sec.gov/Archives/edgar/data/2169895/000216989526000001/primary_doc.xml) | `Veriti Intelligence` | Jackson, MI | Other Technology | Pre-Seed / Seed | $1,500,000 | $100,000 | David Matthew Blank (Executive Officer); Jeffrey Scott Matzen (Director) | 2026-12-14 |
+| 9 | [ServeUS Holdings LLC](https://www.sec.gov/Archives/edgar/data/2169890/000216989026000001/primary_doc.xml) | `ServeUS` | Cos Cob, CT | Other | Pre-Seed / Seed | $325,000 | $325,000 | Paul Bueti (Executive Officer) | 2026-12-14 |
+| 10 | [Archimedes Vascular, Inc.](https://www.sec.gov/Archives/edgar/data/2169698/000216969826000001/primary_doc.xml) | `Archimedes Vascular` | Irvine, CA | Other Health Care | Series A-B | $16,599,993 | $9,399,995 | John Woock (Executive Officer); Prabodh Mathur (Executive Officer) | 2026-12-14 |
 
 > **Note on Clay/Apollo Disambiguation:** Every record includes `cleanBrandStem`, `hqCity`, `hqState`, and public `executives` (`name` + `roles`) with residential street addresses and phone numbers stripped. `website` is deterministically set to `null` (never guessed) so enrichment waterfalls achieve 95%+ precision.
 
