@@ -2,22 +2,22 @@
 
 Auto-updated daily at **13:00 UTC** via GitHub Actions directly from official **SEC EDGAR Form D XML filings** (pooled hedge, VC, and private equity funds automatically excluded).
 
-- **Last Updated:** `2026-12-16 06:23:26 UTC`
+- **Last Updated:** `2026-12-16 21:34:29 UTC`
 - **Scan Window:** `2026-12-02` to `2026-12-16`
-- **SEC Index Hits Scanned:** `2,676` | **Pooled Funds Excluded:** `20` | **Live Operating Startups Shown:** `10`
+- **SEC Index Hits Scanned:** `2,978` | **Pooled Funds Excluded:** `6` | **Live Operating Startups Shown:** `10`
 
 | # | Company (SEC XML) | Clay Brand Stem | HQ Location | Industry | Stage | Offering (USD) | Sold (USD) | Key Executive(s) | Filing Date |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| 1 | [SafeLife Inc.](https://www.sec.gov/Archives/edgar/data/2170404/000217040426000001/primary_doc.xml) | `SafeLife` | Minneapolis, MN | Other Technology | Pre-Seed / Seed | $250,000 | $130,000 | Michael Gilbert Ebener (Executive Officer) | 2026-12-15 |
-| 2 | [OpenMotion AI, Inc](https://www.sec.gov/Archives/edgar/data/2170397/000217039726000001/primary_doc.xml) | `OpenMotion AI` | Dripping Springs, TX | Other Health Care | Pre-Seed / Seed | Indefinite | $1,087,500 | Eric Daniel Ross (Executive Officer); Donghui Wei (Executive Officer) | 2026-12-15 |
-| 3 | [Newport LandVest6, LLC](https://www.sec.gov/Archives/edgar/data/2170332/000217033226000001/primary_doc.xml) | `Newport LandVest6` | Newport News, VA | Residential | Series A-B | $5,450,000 | $5,450,000 | David Chang (Director) | 2026-12-15 |
-| 4 | [PG Houston Industrial DST](https://www.sec.gov/Archives/edgar/data/2170288/000217028826000001/primary_doc.xml) | `PG Houston Industrial DST` | Atlanta, GA | Other Real Estate | Growth / Late | $44,048,735 | $0 | Peachtree Hotel Group II, LLC (Executive Officer); PG Houston Industrial Depositor, LLC (Executive Officer) | 2026-12-15 |
-| 5 | [Travina, Co.](https://www.sec.gov/Archives/edgar/data/2170163/000217016326000001/primary_doc.xml) | `Travina` | Fairburn, GA | Tourism and Travel Services | Pre-Seed / Seed | $300,000 | $10,000 | Elizabeth Leigh Scott (Executive Officer); Sara Marie Hollander (Executive Officer) | 2026-12-15 |
-| 6 | [DW OKLAHOMA 57 LP](https://www.sec.gov/Archives/edgar/data/2170137/000217013726000001/primary_doc.xml) | `DW OKLAHOMA 57` | Irving, TX | Oil and Gas | Pre-Seed / Seed | $1,750,000 | $0 | Rick David Boneau (Executive Officer) | 2026-12-15 |
-| 7 | [Odyssey 415 Nahua LLC](https://www.sec.gov/Archives/edgar/data/2170120/000217012026000002/primary_doc.xml) | `Odyssey 415 Nahua` | Honolulu, HI | Lodging and Conventions | Series A-B | $13,600,000 | $0 | Patricia Chang Moad (Executive Officer) | 2026-12-15 |
-| 8 | [Ability.AI Inc.](https://www.sec.gov/Archives/edgar/data/2170043/000217004326000001/primary_doc.xml) | `Ability.AI` | Newark, DE | Other | Pre-Seed / Seed | $500,000 | $500,000 | IEVGEN VYBOROV (Executive Officer) | 2026-12-15 |
-| 9 | [Bolton Septic Parent, Inc.](https://www.sec.gov/Archives/edgar/data/2170027/000217002726000001/primary_doc.xml) | `Bolton Septic Parent` | Ypsilanti, MI | Other | Pre-Seed / Seed | $2,000,000 | $2,000,000 | Scott Tharp (Executive Officer); Patrick Walden (Director) | 2026-12-15 |
-| 10 | [TLH AMHS 2026-2 LLC](https://www.sec.gov/Archives/edgar/data/2169971/000216997126000001/primary_doc.xml) | `TLH AMHS 2026-2` | Lutz, FL | Residential | Pre-Seed / Seed | $123,058 | $123,058 | Terry Lee Hoekstra (Executive Officer); Andrew J. Whiting (Executive Officer) | 2026-12-15 |
+| 1 | [SOVRA AI, Inc.](https://www.sec.gov/Archives/edgar/data/2170726/000217072626000001/primary_doc.xml) | `SOVRA AI` | Houston, TX | Other Technology | Series A-B | $6,114,433 | $6,114,433 | David Dezso (Executive Officer); Joseph Musselman (Director) | 2026-12-16 |
+| 2 | [Multifamily Reset Fund I, LLC](https://www.sec.gov/Archives/edgar/data/2170709/000217070926000001/primary_doc.xml) | `Multifamily Reset Fund I` | Palm Beach Gardens, FL | Other | Growth / Late | $250,000,000 | $0 | Daniel Wallace (Executive Officer); Nate Armstrong (Executive Officer) | 2026-12-16 |
+| 3 | [Price Warrior Holdings, LP](https://www.sec.gov/Archives/edgar/data/2170676/000217067626000001/primary_doc.xml) | `Price Warrior` | Portsmouth, NH | Other | Pre-Seed / Seed | $176,750 | $32,272 | Mark B. Galvin (Executive Officer); Micromanager, LLC (Executive Officer) | 2026-12-16 |
+| 4 | [AltSpot, Inc.](https://www.sec.gov/Archives/edgar/data/2170653/000217065326000001/primary_doc.xml) | `AltSpot` | Santa Monica, CA | Other Technology | Pre-Seed / Seed | $2,000,000 | $630,000 | CHARLES RYAN BILLINGS (Executive Officer); TYLER ANDREW LUCAS (Executive Officer) | 2026-12-16 |
+| 5 | [Anyo Robotics Inc.](https://www.sec.gov/Archives/edgar/data/2170372/000217037226000001/primary_doc.xml) | `Anyo Robotics` | Singapore, U0 | Other Technology | Pre-Seed / Seed | Indefinite | $125,000 | Gabriel Kintanar Dizon (Executive Officer); Mark Joseph Arellano Kooijman (Executive Officer) | 2026-12-16 |
+| 6 | [Pintail Mining Co LLC](https://www.sec.gov/Archives/edgar/data/2170351/000217035126000001/primary_doc.xml) | `Pintail Mining` | Birmginham, AL | Other Real Estate | Series A-B | $5,150,000 | $0 | Michael Nickoli (Executive Officer) | 2026-12-16 |
+| 7 | [Cauldrant, Inc.](https://www.sec.gov/Archives/edgar/data/2170341/000217034126000001/primary_doc.xml) | `Cauldrant` | Madrid, U3 | Computers | Pre-Seed / Seed | $300,000 | $15,000 | Reinaldo Antonio Romero (Executive Officer); Yanis Taieb (Executive Officer) | 2026-12-16 |
+| 8 | [St. Francis Sand & Gravel, LLC](https://www.sec.gov/Archives/edgar/data/2170254/000217025426000001/primary_doc.xml) | `St. Francis Sand & Gravel` | Charleston, SC | Other Real Estate | Pre-Seed / Seed | $3,850,000 | $0 | Anatoli Semenoff (Executive Officer); Stanley Wilhelm (Executive Officer) | 2026-12-16 |
+| 9 | [Expora Therapeutics, Inc.](https://www.sec.gov/Archives/edgar/data/2170191/000217019126000001/primary_doc.xml) | `Expora Therapeutics` | Frederick, MD | Other Health Care | Pre-Seed / Seed | $1,538,462 | $780,000 | Walter Horst Colsman (Executive Officer); Nicholas H. Pirolli (Executive Officer) | 2026-12-16 |
+| 10 | [Farm Profit Manager, Inc.](https://www.sec.gov/Archives/edgar/data/2170175/000217017526000001/primary_doc.xml) | `Farm Profit Manager` | Rowley, IA | Other Technology | Pre-Seed / Seed | Indefinite | $300,500 | Chris B. Barron (Executive Officer); Alissa M. Barron (Executive Officer) | 2026-12-16 |
 
 > **Note on Clay/Apollo Disambiguation:** Every record includes `cleanBrandStem`, `hqCity`, `hqState`, and public `executives` (`name` + `roles`) with residential street addresses and phone numbers stripped. `website` is deterministically set to `null` (never guessed) so enrichment waterfalls achieve 95%+ precision.
 
