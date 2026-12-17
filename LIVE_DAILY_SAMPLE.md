@@ -2,22 +2,22 @@
 
 Auto-updated daily at **13:00 UTC** via GitHub Actions directly from official **SEC EDGAR Form D XML filings** (pooled hedge, VC, and private equity funds automatically excluded).
 
-- **Last Updated:** `2026-12-16 21:34:29 UTC`
-- **Scan Window:** `2026-12-02` to `2026-12-16`
-- **SEC Index Hits Scanned:** `2,978` | **Pooled Funds Excluded:** `6` | **Live Operating Startups Shown:** `10`
+- **Last Updated:** `2026-12-17 18:14:52 UTC`
+- **Scan Window:** `2026-12-03` to `2026-12-17`
+- **SEC Index Hits Scanned:** `2,939` | **Pooled Funds Excluded:** `22` | **Live Operating Startups Shown:** `10`
 
 | # | Company (SEC XML) | Clay Brand Stem | HQ Location | Industry | Stage | Offering (USD) | Sold (USD) | Key Executive(s) | Filing Date |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| 1 | [SOVRA AI, Inc.](https://www.sec.gov/Archives/edgar/data/2170726/000217072626000001/primary_doc.xml) | `SOVRA AI` | Houston, TX | Other Technology | Series A-B | $6,114,433 | $6,114,433 | David Dezso (Executive Officer); Joseph Musselman (Director) | 2026-12-16 |
-| 2 | [Multifamily Reset Fund I, LLC](https://www.sec.gov/Archives/edgar/data/2170709/000217070926000001/primary_doc.xml) | `Multifamily Reset Fund I` | Palm Beach Gardens, FL | Other | Growth / Late | $250,000,000 | $0 | Daniel Wallace (Executive Officer); Nate Armstrong (Executive Officer) | 2026-12-16 |
-| 3 | [Price Warrior Holdings, LP](https://www.sec.gov/Archives/edgar/data/2170676/000217067626000001/primary_doc.xml) | `Price Warrior` | Portsmouth, NH | Other | Pre-Seed / Seed | $176,750 | $32,272 | Mark B. Galvin (Executive Officer); Micromanager, LLC (Executive Officer) | 2026-12-16 |
-| 4 | [AltSpot, Inc.](https://www.sec.gov/Archives/edgar/data/2170653/000217065326000001/primary_doc.xml) | `AltSpot` | Santa Monica, CA | Other Technology | Pre-Seed / Seed | $2,000,000 | $630,000 | CHARLES RYAN BILLINGS (Executive Officer); TYLER ANDREW LUCAS (Executive Officer) | 2026-12-16 |
-| 5 | [Anyo Robotics Inc.](https://www.sec.gov/Archives/edgar/data/2170372/000217037226000001/primary_doc.xml) | `Anyo Robotics` | Singapore, U0 | Other Technology | Pre-Seed / Seed | Indefinite | $125,000 | Gabriel Kintanar Dizon (Executive Officer); Mark Joseph Arellano Kooijman (Executive Officer) | 2026-12-16 |
-| 6 | [Pintail Mining Co LLC](https://www.sec.gov/Archives/edgar/data/2170351/000217035126000001/primary_doc.xml) | `Pintail Mining` | Birmginham, AL | Other Real Estate | Series A-B | $5,150,000 | $0 | Michael Nickoli (Executive Officer) | 2026-12-16 |
-| 7 | [Cauldrant, Inc.](https://www.sec.gov/Archives/edgar/data/2170341/000217034126000001/primary_doc.xml) | `Cauldrant` | Madrid, U3 | Computers | Pre-Seed / Seed | $300,000 | $15,000 | Reinaldo Antonio Romero (Executive Officer); Yanis Taieb (Executive Officer) | 2026-12-16 |
-| 8 | [St. Francis Sand & Gravel, LLC](https://www.sec.gov/Archives/edgar/data/2170254/000217025426000001/primary_doc.xml) | `St. Francis Sand & Gravel` | Charleston, SC | Other Real Estate | Pre-Seed / Seed | $3,850,000 | $0 | Anatoli Semenoff (Executive Officer); Stanley Wilhelm (Executive Officer) | 2026-12-16 |
-| 9 | [Expora Therapeutics, Inc.](https://www.sec.gov/Archives/edgar/data/2170191/000217019126000001/primary_doc.xml) | `Expora Therapeutics` | Frederick, MD | Other Health Care | Pre-Seed / Seed | $1,538,462 | $780,000 | Walter Horst Colsman (Executive Officer); Nicholas H. Pirolli (Executive Officer) | 2026-12-16 |
-| 10 | [Farm Profit Manager, Inc.](https://www.sec.gov/Archives/edgar/data/2170175/000217017526000001/primary_doc.xml) | `Farm Profit Manager` | Rowley, IA | Other Technology | Pre-Seed / Seed | Indefinite | $300,500 | Chris B. Barron (Executive Officer); Alissa M. Barron (Executive Officer) | 2026-12-16 |
+| 1 | [HF Industrial Growth Fund LLC](https://www.sec.gov/Archives/edgar/data/2170915/000217091526000001/primary_doc.xml) | `HF Industrial Growth Fund` | Grove City, OH | Other Real Estate | Pre-Seed / Seed | $1,025,000 | $0 | Jacob Blackett (Executive Officer) | 2026-12-17 |
+| 2 | [STATE LEASE 2 PARTNERSHIP](https://www.sec.gov/Archives/edgar/data/2170887/000217088726000001/primary_doc.xml) | `STATE LEASE 2 PARTNERSHIP` | Plano, TX | Oil and Gas | Pre-Seed / Seed | $1,696,620 | $0 | JEFFREY MANN (Executive Officer) | 2026-12-17 |
+| 3 | [TWC GROWTH FUND 25, LLC](https://www.sec.gov/Archives/edgar/data/2170812/000217081226000001/primary_doc.xml) | `TWC GROWTH FUND 25` | Alpharetta, GA | Commercial | Growth / Late | $25,000,000 | $0 | Brian G Sutton (Executive Officer) | 2026-12-17 |
+| 4 | [Deployment Company, Inc](https://www.sec.gov/Archives/edgar/data/2170770/000217077026000001/primary_doc.xml) | `Deployment` | Cupertino, CA | Computers | Pre-Seed / Seed | $500,000 | $100,000 | Rohan Pai (Executive Officer); Steven Veshkini (Executive Officer) | 2026-12-17 |
+| 5 | [Auraphase Inc.](https://www.sec.gov/Archives/edgar/data/2170725/000217072526000001/primary_doc.xml) | `Auraphase` | Longmont, CO | Other Technology | Series A-B | $3,000,000 | $10,000 | Christopher Pirooz Michael (Executive Officer); Peter Hellwig (Director) | 2026-12-17 |
+| 6 | [ROSS LANE DEVELOPMENT, LLC - LAKEPOINTE SERIES](https://www.sec.gov/Archives/edgar/data/2170635/000217063526000002/primary_doc.xml) | `ROSS LANE DEVELOPMENT, LLC - LAKEPOINTE SERIES` | Plainfield, IL | Residential | Pre-Seed / Seed | $3,000,000 | $3,000,000 | Tommy L Scofield (Executive Officer); Ari J Rosenthal (Executive Officer) | 2026-12-17 |
+| 7 | [ROSS LANE DEVELOPMENT, LLC - LAKEPOINTE SERIES](https://www.sec.gov/Archives/edgar/data/2170635/000217063526000001/primary_doc.xml) | `ROSS LANE DEVELOPMENT, LLC - LAKEPOINTE SERIES` | Plainfield, IL | Residential | Pre-Seed / Seed | $3,000,000 | $3,000,000 | Tommy L Scofield (Executive Officer); Ari J Rosenthal (Executive Officer) | 2026-12-17 |
+| 8 | [StringBee Inc.](https://www.sec.gov/Archives/edgar/data/2170631/000217063126000001/primary_doc.xml) | `StringBee` | Belmont, CA | Other Technology | Pre-Seed / Seed | $1,000,000 | $750,000 | Frank Albert Wittkampf (Executive Officer) | 2026-12-17 |
+| 9 | [Henry Humphry Holdings, LLC](https://www.sec.gov/Archives/edgar/data/2170501/000217050126000001/primary_doc.xml) | `Henry Humphry` | Fayetteville, AR | Manufacturing | Pre-Seed / Seed | $200,000 | $0 | Tiffany Henry (Executive Officer); Cari Humphry (Executive Officer) | 2026-12-17 |
+| 10 | [Trulogik Inc.](https://www.sec.gov/Archives/edgar/data/2170440/000217044026000001/primary_doc.xml) | `Trulogik` | Baltimore, MD | Other Technology | Series A-B | $3,500,000 | $2,250,000 | Sumeet Seth (Executive Officer) | 2026-12-17 |
 
 > **Note on Clay/Apollo Disambiguation:** Every record includes `cleanBrandStem`, `hqCity`, `hqState`, and public `executives` (`name` + `roles`) with residential street addresses and phone numbers stripped. `website` is deterministically set to `null` (never guessed) so enrichment waterfalls achieve 95%+ precision.
 
