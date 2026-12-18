@@ -2,22 +2,22 @@
 
 Auto-updated daily at **13:00 UTC** via GitHub Actions directly from official **SEC EDGAR Form D XML filings** (pooled hedge, VC, and private equity funds automatically excluded).
 
-- **Last Updated:** `2026-12-17 18:14:52 UTC`
-- **Scan Window:** `2026-12-03` to `2026-12-17`
-- **SEC Index Hits Scanned:** `2,939` | **Pooled Funds Excluded:** `22` | **Live Operating Startups Shown:** `10`
+- **Last Updated:** `2026-12-18 17:59:44 UTC`
+- **Scan Window:** `2026-12-04` to `2026-12-18`
+- **SEC Index Hits Scanned:** `3,074` | **Pooled Funds Excluded:** `2` | **Live Operating Startups Shown:** `10`
 
 | # | Company (SEC XML) | Clay Brand Stem | HQ Location | Industry | Stage | Offering (USD) | Sold (USD) | Key Executive(s) | Filing Date |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| 1 | [HF Industrial Growth Fund LLC](https://www.sec.gov/Archives/edgar/data/2170915/000217091526000001/primary_doc.xml) | `HF Industrial Growth Fund` | Grove City, OH | Other Real Estate | Pre-Seed / Seed | $1,025,000 | $0 | Jacob Blackett (Executive Officer) | 2026-12-17 |
-| 2 | [STATE LEASE 2 PARTNERSHIP](https://www.sec.gov/Archives/edgar/data/2170887/000217088726000001/primary_doc.xml) | `STATE LEASE 2 PARTNERSHIP` | Plano, TX | Oil and Gas | Pre-Seed / Seed | $1,696,620 | $0 | JEFFREY MANN (Executive Officer) | 2026-12-17 |
-| 3 | [TWC GROWTH FUND 25, LLC](https://www.sec.gov/Archives/edgar/data/2170812/000217081226000001/primary_doc.xml) | `TWC GROWTH FUND 25` | Alpharetta, GA | Commercial | Growth / Late | $25,000,000 | $0 | Brian G Sutton (Executive Officer) | 2026-12-17 |
-| 4 | [Deployment Company, Inc](https://www.sec.gov/Archives/edgar/data/2170770/000217077026000001/primary_doc.xml) | `Deployment` | Cupertino, CA | Computers | Pre-Seed / Seed | $500,000 | $100,000 | Rohan Pai (Executive Officer); Steven Veshkini (Executive Officer) | 2026-12-17 |
-| 5 | [Auraphase Inc.](https://www.sec.gov/Archives/edgar/data/2170725/000217072526000001/primary_doc.xml) | `Auraphase` | Longmont, CO | Other Technology | Series A-B | $3,000,000 | $10,000 | Christopher Pirooz Michael (Executive Officer); Peter Hellwig (Director) | 2026-12-17 |
-| 6 | [ROSS LANE DEVELOPMENT, LLC - LAKEPOINTE SERIES](https://www.sec.gov/Archives/edgar/data/2170635/000217063526000002/primary_doc.xml) | `ROSS LANE DEVELOPMENT, LLC - LAKEPOINTE SERIES` | Plainfield, IL | Residential | Pre-Seed / Seed | $3,000,000 | $3,000,000 | Tommy L Scofield (Executive Officer); Ari J Rosenthal (Executive Officer) | 2026-12-17 |
-| 7 | [ROSS LANE DEVELOPMENT, LLC - LAKEPOINTE SERIES](https://www.sec.gov/Archives/edgar/data/2170635/000217063526000001/primary_doc.xml) | `ROSS LANE DEVELOPMENT, LLC - LAKEPOINTE SERIES` | Plainfield, IL | Residential | Pre-Seed / Seed | $3,000,000 | $3,000,000 | Tommy L Scofield (Executive Officer); Ari J Rosenthal (Executive Officer) | 2026-12-17 |
-| 8 | [StringBee Inc.](https://www.sec.gov/Archives/edgar/data/2170631/000217063126000001/primary_doc.xml) | `StringBee` | Belmont, CA | Other Technology | Pre-Seed / Seed | $1,000,000 | $750,000 | Frank Albert Wittkampf (Executive Officer) | 2026-12-17 |
-| 9 | [Henry Humphry Holdings, LLC](https://www.sec.gov/Archives/edgar/data/2170501/000217050126000001/primary_doc.xml) | `Henry Humphry` | Fayetteville, AR | Manufacturing | Pre-Seed / Seed | $200,000 | $0 | Tiffany Henry (Executive Officer); Cari Humphry (Executive Officer) | 2026-12-17 |
-| 10 | [Trulogik Inc.](https://www.sec.gov/Archives/edgar/data/2170440/000217044026000001/primary_doc.xml) | `Trulogik` | Baltimore, MD | Other Technology | Series A-B | $3,500,000 | $2,250,000 | Sumeet Seth (Executive Officer) | 2026-12-17 |
+| 1 | [UG FTW Highline LP](https://www.sec.gov/Archives/edgar/data/2171184/000217118426000001/primary_doc.xml) | `UG FTW Highline` | Houston, TX | Residential | Growth / Late | Indefinite | $26,950,000 | Jon Karol Hyduke (Director) | 2026-12-18 |
+| 2 | [ROOSTR INC](https://www.sec.gov/Archives/edgar/data/2171155/000217115526000001/primary_doc.xml) | `ROOSTR` | San Diego, CA | Other Technology | Pre-Seed / Seed | $250,000 | $250,000 | Christopher Richard John Anderson (Executive Officer) | 2026-12-18 |
+| 3 | [Maine Hospitality Collective LLC](https://www.sec.gov/Archives/edgar/data/2171113/000217111326000001/primary_doc.xml) | `Maine Hospitality Collective` | Salem, NH | Other | Pre-Seed / Seed | $3,680,000 | $0 | Michael Ketchen (Executive Officer); Hannah Ketchen (Executive Officer) | 2026-12-18 |
+| 4 | [nudaLabs, LLC](https://www.sec.gov/Archives/edgar/data/2171093/000217109326000001/primary_doc.xml) | `nudaLabs` | Bentonville, AR | Other Health Care | Pre-Seed / Seed | $1,000,000 | $150,000 | Nicholas Tenney Ogle (Executive Officer); Chanika Arlene Ogle (Executive Officer) | 2026-12-18 |
+| 5 | [PulsePoint Gulf ASC, LLC](https://www.sec.gov/Archives/edgar/data/2171081/000217108126000001/primary_doc.xml) | `PulsePoint Gulf ASC` | Tampa, FL | Other Health Care | Pre-Seed / Seed | $3,988,000 | $0 | Kevin Joseph Connor (Executive Officer); PulsePoint EP, LLC (Promoter) | 2026-12-18 |
+| 6 | [Uploading Lab, Inc.](https://www.sec.gov/Archives/edgar/data/2171065/000217106526000001/primary_doc.xml) | `Uploading` | Espoo, H9 | Biotechnology | Pre-Seed / Seed | $800,000 | $100,000 | Robin Mistral Robert Gustafsson (Executive Officer); Henrik Julian Mikkonen (Executive Officer) | 2026-12-18 |
+| 7 | [Mundane Systems, Inc.](https://www.sec.gov/Archives/edgar/data/2171043/000217104326000001/primary_doc.xml) | `Mundane Systems` | Palo Alto, CA | Other Technology | Series A-B | $11,129,995 | $11,044,996 | Theodore Paul Nash (Executive Officer); Nick Kim (Director) | 2026-12-18 |
+| 8 | [Hera Fine Jewelry, Inc.](https://www.sec.gov/Archives/edgar/data/2170938/000217093826000001/primary_doc.xml) | `Hera Fine Jewelry` | New York, NY | Other | Pre-Seed / Seed | $350,000 | $100,000 | Lauren Boc (Executive Officer) | 2026-12-18 |
+| 9 | [NAVA HEALTH HOLDINGS, INC](https://www.sec.gov/Archives/edgar/data/2170935/000217093526000001/primary_doc.xml) | `NAVA HEALTH` | Boca Raton, FL | Other Health Care | Pre-Seed / Seed | $1,709,715 | $209,715 | Bernaldo Dancel (Executive Officer); Zachary Dancel (Executive Officer) | 2026-12-18 |
+| 10 | [Pod Connect Inc](https://www.sec.gov/Archives/edgar/data/2170868/000217086826000001/primary_doc.xml) | `Pod Connect` | Fort Lauderdale, FL | Other Technology | Pre-Seed / Seed | $155,000 | $155,000 | James Anthony Procanik (Executive Officer); Kayleen Amelia Procanik (Executive Officer) | 2026-12-18 |
 
 > **Note on Clay/Apollo Disambiguation:** Every record includes `cleanBrandStem`, `hqCity`, `hqState`, and public `executives` (`name` + `roles`) with residential street addresses and phone numbers stripped. `website` is deterministically set to `null` (never guessed) so enrichment waterfalls achieve 95%+ precision.
 
