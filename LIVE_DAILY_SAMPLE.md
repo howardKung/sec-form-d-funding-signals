@@ -2,22 +2,22 @@
 
 Auto-updated daily at **13:00 UTC** via GitHub Actions directly from official **SEC EDGAR Form D XML filings** (pooled hedge, VC, and private equity funds automatically excluded).
 
-- **Last Updated:** `2026-12-22 19:50:23 UTC`
-- **Scan Window:** `2026-12-08` to `2026-12-22`
-- **SEC Index Hits Scanned:** `3,050` | **Pooled Funds Excluded:** `12` | **Live Operating Startups Shown:** `10`
+- **Last Updated:** `2026-12-23 19:29:42 UTC`
+- **Scan Window:** `2026-12-09` to `2026-12-23`
+- **SEC Index Hits Scanned:** `3,303` | **Pooled Funds Excluded:** `13` | **Live Operating Startups Shown:** `10`
 
 | # | Company (SEC XML) | Clay Brand Stem | HQ Location | Industry | Stage | Offering (USD) | Sold (USD) | Key Executive(s) | Filing Date |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| 1 | [PSSF I Seattle Side Car, LLC](https://www.sec.gov/Archives/edgar/data/2171374/000217137426000001/primary_doc.xml) | `PSSF I Seattle Side Car` | Atlanta, GA | Other Real Estate | Series A-B | $10,285,714 | $0 | DF Capital II, LLC (Executive Officer); DF Capital TR, LLC (Executive Officer) | 2026-12-21 |
-| 2 | [Pathway RMS Holdings, LP](https://www.sec.gov/Archives/edgar/data/2171373/000217137326000001/primary_doc.xml) | `Pathway RMS` | New York, NY | Business Services | Growth / Late | $45,000,000 | $45,000,000 | Eric Kogan (Executive Officer); Ajit Bopalkar (Director) | 2026-12-21 |
-| 3 | [Hammad LLC](https://www.sec.gov/Archives/edgar/data/2171332/000217133226000001/primary_doc.xml) | `Hammad` | Boston, MA | Retailing | Pre-Seed / Seed | $500,000 | $50,000 | Hammad Ahmed (Executive Officer) | 2026-12-21 |
-| 4 | [Corvus Corax Inc.](https://www.sec.gov/Archives/edgar/data/2171326/000217132626000001/primary_doc.xml) | `Corvus Corax` | Claymont, DE | Other | Pre-Seed / Seed | $100,000 | $5,000 | David Michael Ewalt (Executive Officer) | 2026-12-21 |
-| 5 | [Plutos Savings, Inc.](https://www.sec.gov/Archives/edgar/data/2171290/000217129026000001/primary_doc.xml) | `Plutos Savings` | Coronado, CA | Other Banking and Financial Services | Pre-Seed / Seed | $175,000 | $175,000 | Ramy Jaibaji (Executive Officer); Callum Jack Arnaudy (Executive Officer) | 2026-12-21 |
-| 6 | [COMPLEXE, INC.](https://www.sec.gov/Archives/edgar/data/2171276/000217127626000001/primary_doc.xml) | `COMPLEXE` | New York, NY | Other Technology | Pre-Seed / Seed | $450,000 | $200,000 | Julia Van Orden Delaney (Executive Officer) | 2026-12-21 |
-| 7 | [Grace Care Navigation Services, Inc](https://www.sec.gov/Archives/edgar/data/2171180/000217118026000001/primary_doc.xml) | `Grace Care Navigation Services` | Wilmington, DE | Other Health Care | Pre-Seed / Seed | $2,000,000 | $1,324,286 | Yishai Knobel (Executive Officer); Kfir Eyal (Executive Officer) | 2026-12-21 |
-| 8 | [Save Hivemind, Inc.](https://www.sec.gov/Archives/edgar/data/2171142/000217114226000001/primary_doc.xml) | `Save Hivemind` | Champaign, IL | Other Technology | Pre-Seed / Seed | $100,000 | $5,000 | Andrew Miller (Executive Officer); Xinyuan Sun (Executive Officer) | 2026-12-21 |
-| 9 | [Eubiosis Labs Inc.](https://www.sec.gov/Archives/edgar/data/2171128/000217112826000001/primary_doc.xml) | `Eubiosis` | Los Angeles, CA | Biotechnology | Series A-B | $5,000,000 | $1,250,000 | David Meriwether III (Executive Officer); Jay Wohlgemuth (Executive Officer) | 2026-12-21 |
-| 10 | [Cadenza AI, Inc.](https://www.sec.gov/Archives/edgar/data/2171025/000217102526000001/primary_doc.xml) | `Cadenza AI` | Los Angeles, CA | Other Technology | Pre-Seed / Seed | Indefinite | $100,000 | Meir Alelov (Executive Officer) | 2026-12-21 |
+| 1 | [608 Azalea, LLC](https://www.sec.gov/Archives/edgar/data/2171927/000217192726000001/primary_doc.xml) | `608 Azalea` | Prosper, TX | Residential | Series A-B | $4,000,000 | $0 | Mohammad Omar Khan (Executive Officer); Boardwalk R Wealth LLC (Promoter) | 2026-12-23 |
+| 2 | [Cole West Development, LLC](https://www.sec.gov/Archives/edgar/data/2171800/000217180026000001/primary_doc.xml) | `Cole West Development` | Centerville, UT | Other Real Estate | Pre-Seed / Seed | $400,000 | $400,000 | Darlene Carter (Executive Officer); Colin Wright (Executive Officer) | 2026-12-23 |
+| 3 | [Thetic, Inc.](https://www.sec.gov/Archives/edgar/data/2171782/000217178226000001/primary_doc.xml) | `Thetic` | Warminster, PA | Retailing | Pre-Seed / Seed | $500,000 | $75,000 | Frank Steck (Executive Officer) | 2026-12-23 |
+| 4 | [Buddy's Holdings LLC](https://www.sec.gov/Archives/edgar/data/2171764/000217176426000001/primary_doc.xml) | `Buddy's` | Lake Ozark, MO | Lodging and Conventions | Pre-Seed / Seed | $500,000 | $0 | Oscar William Jenkins (Executive Officer) | 2026-12-23 |
+| 5 | [CW Regent Street QOF, LLC](https://www.sec.gov/Archives/edgar/data/2171747/000217174726000001/primary_doc.xml) | `CW Regent Street QOF` | Centerville, UT | Other Real Estate | Pre-Seed / Seed | $600,000 | $500,000 | Colin Wright (Executive Officer); Darlene Carter (Executive Officer) | 2026-12-23 |
+| 6 | [Woodland Park Commercial Holdings, LLC](https://www.sec.gov/Archives/edgar/data/2171745/000217174526000001/primary_doc.xml) | `Woodland Park Commercial` | Chesterfield, MO | Other Real Estate | Pre-Seed / Seed | $1,860,000 | $1,060,000 | ROBERT WILLIAM BYNUM (Executive Officer); GILDA VANDERHEYDEN (Promoter) | 2026-12-23 |
+| 7 | [Springphy AI, Inc.](https://www.sec.gov/Archives/edgar/data/2171700/000217170026000001/primary_doc.xml) | `Springphy AI` | Orange, CT | Other Technology | Series A-B | $5,000,000 | $200,000 | LI (Executive Officer) | 2026-12-23 |
+| 8 | [Drop Shot Divas LLC](https://www.sec.gov/Archives/edgar/data/2171599/000217159926000001/primary_doc.xml) | `Drop Shot Divas` | Denver, CO | Other | Pre-Seed / Seed | $350,000 | $175,000 | Betsy Leighton (Executive Officer) | 2026-12-23 |
+| 9 | [Healthcare Automation Services Inc.](https://www.sec.gov/Archives/edgar/data/2171456/000217145626000001/primary_doc.xml) | `Healthcare Automation Services` | Phoenixville, PA | Other Technology | Series A-B | $4,025,000 | $2,524,997 | Alex Zacney (Executive Officer); Dhruv Malik (Executive Officer) | 2026-12-23 |
+| 10 | [Point01 Biosciences Inc.](https://www.sec.gov/Archives/edgar/data/2171384/000217138426000001/primary_doc.xml) | `Point01 Biosciences` | Houston, TX | Other Health Care | Pre-Seed / Seed | $230,000 | $230,000 | Friedrich Leopold Ackermann (Executive Officer); Daniel Sebastian von Janowski (Executive Officer) | 2026-12-23 |
 
 > **Note on Clay/Apollo Disambiguation:** Every record includes `cleanBrandStem`, `hqCity`, `hqState`, and public `executives` (`name` + `roles`) with residential street addresses and phone numbers stripped. `website` is deterministically set to `null` (never guessed) so enrichment waterfalls achieve 95%+ precision.
 
