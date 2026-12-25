@@ -2,9 +2,9 @@
 
 Auto-updated daily at **13:00 UTC** via GitHub Actions directly from official **SEC EDGAR Form D XML filings** (pooled hedge, VC, and private equity funds automatically excluded).
 
-- **Last Updated:** `2026-12-24 19:26:37 UTC`
-- **Scan Window:** `2026-12-10` to `2026-12-24`
-- **SEC Index Hits Scanned:** `3,109` | **Pooled Funds Excluded:** `2` | **Live Operating Startups Shown:** `10`
+- **Last Updated:** `2026-12-25 19:14:04 UTC`
+- **Scan Window:** `2026-12-11` to `2026-12-25`
+- **SEC Index Hits Scanned:** `2,835` | **Pooled Funds Excluded:** `2` | **Live Operating Startups Shown:** `10`
 
 | # | Company (SEC XML) | Clay Brand Stem | HQ Location | Industry | Stage | Offering (USD) | Sold (USD) | Key Executive(s) | Filing Date |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
