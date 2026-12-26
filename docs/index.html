@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Daily US Startup Funding Signals — SEC Form D Live Tracker (Crunchbase Alternative)</title>
+  <meta name="description" content="Auto-updated daily at 13:00 UTC directly from official SEC EDGAR Form D XML filings. Track newly funded US operating startups 30-90 days before Crunchbase with 95%+ Clay/Apollo disambiguation keys and pooled-fund exclusion." />
+  <link rel="canonical" href="https://howardkung.github.io/sec-form-d-funding-signals/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Daily US Startup Funding Signals — SEC Form D Live Tracker" />
+  <meta property="og:description" content="Live daily SEC EDGAR Form D startup funding feed (pooled VC/hedge funds excluded). Built for Clay, Apollo, n8n, and RevOps pipelines." />
+  <meta property="og:url" content="https://howardkung.github.io/sec-form-d-funding-signals/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Dataset",
+        "name": "Daily US Startup Funding Signals — SEC EDGAR Form D Live Tracker (Zero-PII)",
+        "description": "Daily automated stream of newly funded US operating startups extracted directly from official SEC EDGAR Form D XML filings 30-90 days before Crunchbase. Pooled investment funds and residential personal addresses are automatically stripped.",
+        "url": "https://howardkung.github.io/sec-form-d-funding-signals/",
+        "isAccessibleForFree": true,
+        "license": "https://opensource.org/licenses/MIT",
+        "temporalCoverage": "2026/..",
+        "keywords": [
+          "SEC Form D API",
+          "startup funding signals",
+          "Crunchbase alternative",
+          "newly funded startups list",
+          "Clay enrichment",
+          "Apollo B2B leads",
+          "Zero-PII RevOps"
+        ],
+        "distribution": {
+          "@type": "DataDownload",
+          "encodingFormat": "text/markdown",
+          "contentUrl": "https://raw.githubusercontent.com/howardKung/sec-form-d-funding-signals/main/LIVE_DAILY_SAMPLE.md"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "US Startup Funding Leads — SEC Form D API",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Cloud, Apify, n8n, REST API, MCP",
+        "url": "https://apify.com/howardkung/sec-form-d-funding-signals",
+        "offers": {
+          "@type": "Offer",
+          "price": "0.01",
+          "priceCurrency": "USD",
+          "description": "Pay-Per-Event on Apify Store with $0.00 Zero-Charge Protection when 0 startups match filters."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #090a0d;
+      --panel: #101217;
+      --elevated: #171a22;
+      --border: #202532;
+      --border-strong: #2f374a;
+      --text: #f3f5f8;
+      --muted: #9aa2b2;
+      --dim: #677083;
+      --emerald: #10b981;
+      --emerald-bg: rgba(16, 185, 129, 0.12);
+      --amber: #f59e0b;
+      --amber-bg: rgba(245, 158, 11, 0.12);
+      --display: 'Space Grotesk', sans-serif;
+      --sans: 'Inter', sans-serif;
+      --mono: 'JetBrains Mono', monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font-family: var(--sans); font-size: 14.5px; line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .num, code, .mono { font-family: var(--mono); font-variant-numeric: tabular-nums; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1260px; margin: 0 auto; padding: 0 22px; }
+    .topbar {
+      background: #060709; border-bottom: 1px solid var(--border);
+      font-family: var(--mono); font-size: 12px; color: var(--muted); padding: 9px 0;
+    }
+    .topbar-inner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+    .badge-live {
+      display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px;
+      background: var(--emerald-bg); border: 1px solid rgba(16,185,129,0.35); color: var(--emerald); font-weight: 600;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--emerald); }
+    header { padding: 44px 0 32px; border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      font-family: var(--mono); font-size: 12px; text-transform: uppercase;
+      letter-spacing: 0.08em; color: var(--amber); display: block; margin-bottom: 10px;
+    }
+    h1 {
+      font-family: var(--display); font-size: clamp(28px, 3.8vw, 44px);
+      line-height: 1.12; letter-spacing: -0.025em; margin: 0 0 14px;
+    }
+    .lead { color: var(--muted); max-width: 800px; font-size: 16px; margin: 0 0 24px; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 7px; padding: 9px 15px;
+      font-family: var(--mono); font-size: 12.5px; font-weight: 600;
+      border: 1px solid var(--border-strong); background: var(--elevated); color: var(--text);
+      border-radius: 3px; cursor: pointer;
+    }
+    .btn:hover { border-color: var(--muted); }
+    .btn-primary { background: var(--text); color: #090a0d; border-color: var(--text); }
+    .btn-amber { background: var(--amber); color: #090a0d; border-color: var(--amber); }
+    .btn-emerald { background: var(--emerald-bg); color: var(--emerald); border-color: rgba(16,185,129,0.45); }
+
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr);
+      border-top: 1px solid var(--border); border-left: 1px solid var(--border); margin-top: 28px;
+    }
+    .kpi {
+      padding: 16px 18px; background: var(--panel);
+      border-right: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    }
+    .kpi-label { font-family: var(--mono); font-size: 11px; color: var(--dim); text-transform: uppercase; }
+    .kpi-val { font-family: var(--mono); font-size: 22px; font-weight: 700; margin-top: 4px; font-variant-numeric: tabular-nums; }
+
+    .section { padding: 42px 0; border-bottom: 1px solid var(--border); }
+    .toolbar {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 12px; padding: 14px 18px; background: var(--panel);
+      border: 1px solid var(--border-strong); border-bottom: none;
+    }
+    .controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    input[type="search"], select {
+      background: var(--bg); border: 1px solid var(--border-strong); color: var(--text);
+      padding: 8px 12px; font-family: var(--mono); font-size: 12.5px; border-radius: 2px;
+    }
+    input[type="search"] { min-width: 260px; }
+    .table-box { border: 1px solid var(--border-strong); background: var(--panel); overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th {
+      text-align: left; padding: 11px 14px; background: #0c0e13;
+      font-family: var(--mono); font-size: 11px; text-transform: uppercase; color: var(--dim);
+      border-bottom: 1px solid var(--border); white-space: nowrap;
+    }
+    td { padding: 13px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:hover { background: #161a23; }
+    .tag {
+      display: inline-block; padding: 2px 6px; font-family: var(--mono); font-size: 11px;
+      border: 1px solid var(--border-strong); background: var(--elevated); color: var(--muted);
+      border-radius: 2px;
+    }
+    .tag-stage { background: var(--emerald-bg); border-color: rgba(16,185,129,0.4); color: var(--emerald); }
+
+    .cta-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+    }
+    .cta-card {
+      border: 1px solid var(--border-strong); background: var(--panel); padding: 26px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .cta-card.highlight {
+      border-color: rgba(245, 158, 11, 0.45);
+      background: linear-gradient(180deg, #13151c 0%, #0d0f14 100%);
+    }
+    .cta-card h3 { font-family: var(--display); font-size: 21px; margin: 8px 0 10px; }
+    .cta-card p { color: var(--muted); font-size: 13.5px; margin: 0 0 18px; }
+    footer { padding: 32px 0; color: var(--dim); font-size: 12.5px; }
+    @media (max-width: 900px) {
+      .kpi-grid, .cta-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+        <span class="badge-live"><span class="dot"></span> DAILY SEC EDGAR XML SYNC (13:00 UTC)</span>
+        <span id="syncIndicator">SOURCE: VERIFIED DAILY SNAPSHOT</span>
+        <span>POOLED HEDGE/VC FUNDS EXCLUDED</span>
+      </div>
+      <div style="display:flex;gap:16px;">
+        <a href="https://howardkung.github.io/signalstack-revops-os/">← SignalStack RevOps OS Hub</a>
+        <a href="https://howardkung.github.io/shopify-app-store-growth-intel/">Shopify Gap Weekly Feed ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <header>
+    <div class="container">
+      <span class="eyebrow">Federal Reg D XML Telemetry · 30–90 Days Before Crunchbase</span>
+      <h1>Daily US Startup Funding Signals — SEC Form D Live Tracker</h1>
+      <p class="lead">
+        Under SEC Regulation D, US startups raising private capital must file Form D within <strong>15 days of first sale</strong>. This tracker parses live SEC EDGAR XML daily, automatically strips ~70% pooled hedge/PE/VC fund noise and residential street/phone PII, and outputs <strong>95%+ Clay &amp; Apollo composite disambiguation keys</strong> (<code>cleanBrandStem</code> + <code>hqCity/State</code> + <code>executives</code>).
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="https://apify.com/howardkung/sec-form-d-funding-signals" target="_blank" rel="noopener">Automate Full Backfills &amp; Filters on Apify ↗</a>
+        <a class="btn btn-amber" href="https://howardk1.gumroad.com/l/agentguard-pro-kit" target="_blank" rel="noopener">Get AgentGuard Pro Kit ($49 / $89) ↗</a>
+        <a class="btn btn-emerald" href="https://howardkung.github.io/signalstack-revops-os/">All 6 Zero-PII Signal APIs</a>
+        <a class="btn" href="https://github.com/howardKung/sec-form-d-funding-signals" target="_blank" rel="noopener">GitHub &amp; n8n Workflow</a>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi">
+          <div class="kpi-label">Last SEC EDGAR Sweep</div>
+          <div class="kpi-val" id="kpiUpdated" style="font-size:16px;">2026-12-25 19:14 UTC</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">SEC Index Hits Scanned</div>
+          <div class="kpi-val" id="kpiHits">2,835</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Sample Total Offering</div>
+          <div class="kpi-val" id="kpiTotalOffering">$10,653,771</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-label">Apify Zero-Charge Guard</div>
+          <div class="kpi-val" style="color:var(--emerald);">$0 on 0 Matches</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="toolbar">
+        <div class="controls">
+          <input type="search" id="searchInput" placeholder="Search startup, stem, state (TX, NY...), executive..." aria-label="Search Form D startups" />
+          <select id="stageFilter" aria-label="Filter by inferred stage">
+            <option value="">All Inferred Stages</option>
+            <option value="Pre-Seed / Seed">Pre-Seed / Seed</option>
+            <option value="Series A-B">Series A-B</option>
+            <option value="Growth / Late">Growth / Late</option>
+          </select>
+          <select id="minOfferFilter" aria-label="Filter by minimum offering">
+            <option value="0">Any Offering Size</option>
+            <option value="500000">$500,000+ Offering</option>
+            <option value="1000000">$1,000,000+ Offering</option>
+          </select>
+        </div>
+        <div class="controls">
+          <button type="button" class="btn" id="copyClayJsonBtn">Copy Clay/Apollo JSON</button>
+          <button type="button" class="btn" id="copyCsvBtn">Copy CSV</button>
+        </div>
+      </div>
+
+      <div class="table-box">
+        <table>
+          <thead>
+            <tr>
+              <th>Company (SEC XML Proof)</th>
+              <th>Clay Brand Stem</th>
+              <th>HQ City / State</th>
+              <th>Industry &amp; Stage</th>
+              <th>Offering / Sold (USD)</th>
+              <th>Public Executives &amp; Filing Date</th>
+            </tr>
+          </thead>
+          <tbody id="filingsTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- High-Conversion Dual CTA Section -->
+    <section class="section">
+      <div class="cta-grid">
+        <div class="cta-card">
+          <div>
+            <span class="eyebrow">Production API · Webhooks · 365-Day Backfills</span>
+            <h3>Need State/Industry Filters, 1,000+ Leads, or Daily Cron Webhooks?</h3>
+            <p>
+              This public tracker displays the daily 10-startup proof sample. Run the production engine on <strong>Apify Store</strong> to filter across <code>["Technology", "Computers", "Biotechnology", "Health Care"]</code>, target specific US states (<code>CA</code>, <code>NY</code>, <code>TX</code>, <code>MA</code>), enforce minimum closed capital (<code>minAmountSoldUsd</code>), and trigger automated n8n / Clay enrichment webhooks with <strong>$0.00 Zero-Charge Protection</strong> on empty runs.
+            </p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="https://apify.com/howardkung/sec-form-d-funding-signals" target="_blank" rel="noopener">Subscribe &amp; Run on Apify Store ↗</a>
+            <a class="btn" href="https://github.com/howardKung/sec-form-d-funding-signals/blob/main/examples/n8n-workflow.json" target="_blank" rel="noopener">Download Ready n8n Workflow</a>
+          </div>
+        </div>
+
+        <div class="cta-card highlight">
+          <div>
+            <span class="eyebrow">AI SDR Budget Protection &amp; Client ROI Portal</span>
+            <h3>AgentGuard Pro Kit — $49 Solo / $89 Agency Unlimited</h3>
+            <p>
+              Piping daily SEC Form D leads into AI cold-email agents without atomic spend caps can burn $500+ overnight on runaway webhook retries. <strong>AgentGuard Pro Kit</strong> adds PostgreSQL <code>SELECT ... FOR UPDATE</code> budget circuit breakers, automatic Webhook Dead-Letter Queue (DLQ) replay, a Node.js 22 MCP Guardrail Proxy, and a <strong>White-Label Client ROI Dashboard</strong>.
+            </p>
+          </div>
+          <div class="btn-row">
+            <a class="btn btn-amber" href="https://howardk1.gumroad.com/l/agentguard-pro-kit" target="_blank" rel="noopener">Buy AgentGuard Pro Kit on Gumroad ↗</a>
+            <a class="btn" href="https://howardkung.github.io/signalstack-revops-os/">Explore All 6 SignalStack APIs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;">
+      <span>Public US SEC EDGAR Form D Data · Educational &amp; RevOps Research Only. Residential addresses &amp; phones stripped.</span>
+      <span class="mono">
+        <a href="https://howardkung.github.io/signalstack-revops-os/">SignalStack Hub</a> ·
+        <a href="https://apify.com/howardkung/sec-form-d-funding-signals">Apify API</a> ·
+        <a href="https://howardk1.gumroad.com/l/agentguard-pro-kit">Gumroad</a>
+      </span>
+    </div>
+  </footer>
+
+  <script id="fallbackMarkdown" type="text/plain"># US Startup Funding Leads — Daily Live Sample ($0 Proof)
+
+Auto-updated daily at **13:00 UTC** via GitHub Actions directly from official **SEC EDGAR Form D XML filings** (pooled hedge, VC, and private equity funds automatically excluded).
+
+- **Last Updated:** `2026-12-25 19:14:04 UTC`
+- **Scan Window:** `2026-12-11` to `2026-12-25`
+- **SEC Index Hits Scanned:** `2,835` | **Pooled Funds Excluded:** `2` | **Live Operating Startups Shown:** `10`
+
+| # | Company (SEC XML) | Clay Brand Stem | HQ Location | Industry | Stage | Offering (USD) | Sold (USD) | Key Executive(s) | Filing Date |
+| :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
+| 1 | [Henosis Technologies LLC](https://www.sec.gov/Archives/edgar/data/2172039/000217203926000001/primary_doc.xml) | `Henosis Technologies` | Grand Prairie, TX | Other Technology | Pre-Seed / Seed | $500,000 | $175,000 | Mark William Fordyce II (Executive Officer) | 2026-12-23 |
+| 2 | [Go Vitalize Inc.](https://www.sec.gov/Archives/edgar/data/2171993/000217199326000001/primary_doc.xml) | `Go Vitalize` | New York, NY | Other Health Care | Pre-Seed / Seed | $1,500,000 | $300,000 | Melania Maria Byrd (Executive Officer); Michael Andrew Evans (Executive Officer) | 2026-12-23 |
+| 3 | [Wise Sovereign Technologies LLC](https://www.sec.gov/Archives/edgar/data/2171946/000217194626000001/primary_doc.xml) | `Wise Sovereign Technologies` | Longview, TX | Other Technology | Pre-Seed / Seed | $200,000 | $80,000 | Jubal Dee Alexander (Executive Officer) | 2026-12-23 |
+| 4 | [608 Azalea, LLC](https://www.sec.gov/Archives/edgar/data/2171927/000217192726000001/primary_doc.xml) | `608 Azalea` | Prosper, TX | Residential | Series A-B | $4,000,000 | $0 | Mohammad Omar Khan (Executive Officer); Boardwalk R Wealth LLC (Promoter) | 2026-12-23 |
+| 5 | [Cole West Development, LLC](https://www.sec.gov/Archives/edgar/data/2171800/000217180026000001/primary_doc.xml) | `Cole West Development` | Centerville, UT | Other Real Estate | Pre-Seed / Seed | $400,000 | $400,000 | Darlene Carter (Executive Officer); Colin Wright (Executive Officer) | 2026-12-23 |
+| 6 | [Thetic, Inc.](https://www.sec.gov/Archives/edgar/data/2171782/000217178226000001/primary_doc.xml) | `Thetic` | Warminster, PA | Retailing | Pre-Seed / Seed | $500,000 | $75,000 | Frank Steck (Executive Officer) | 2026-12-23 |
+| 7 | [Buddy's Holdings LLC](https://www.sec.gov/Archives/edgar/data/2171764/000217176426000001/primary_doc.xml) | `Buddy's` | Lake Ozark, MO | Lodging and Conventions | Pre-Seed / Seed | $500,000 | $0 | Oscar William Jenkins (Executive Officer) | 2026-12-23 |
+| 8 | [Imagen Wilmot Support Services, LLC](https://www.sec.gov/Archives/edgar/data/2171751/000217175126000001/primary_doc.xml) | `Imagen Wilmot Support Services` | Scottsdale, AZ | Other Health Care | Pre-Seed / Seed | $593,771 | $593,771 | Rezwan Manji (Executive Officer); David Diekmann (Executive Officer) | 2026-12-23 |
+| 9 | [CW Regent Street QOF, LLC](https://www.sec.gov/Archives/edgar/data/2171747/000217174726000001/primary_doc.xml) | `CW Regent Street QOF` | Centerville, UT | Other Real Estate | Pre-Seed / Seed | $600,000 | $500,000 | Colin Wright (Executive Officer); Darlene Carter (Executive Officer) | 2026-12-23 |
+| 10 | [Woodland Park Commercial Holdings, LLC](https://www.sec.gov/Archives/edgar/data/2171745/000217174526000001/primary_doc.xml) | `Woodland Park Commercial` | Chesterfield, MO | Other Real Estate | Pre-Seed / Seed | $1,860,000 | $1,060,000 | ROBERT WILLIAM BYNUM (Executive Officer); GILDA VANDERHEYDEN (Promoter) | 2026-12-23 |
+
+> **Note on Clay/Apollo Disambiguation:** Every record includes `cleanBrandStem`, `hqCity`, `hqState`, and public `executives` (`name` + `roles`) with residential street addresses and phone numbers stripped. `website` is deterministically set to `null` (never guessed) so enrichment waterfalls achieve 95%+ precision.
+
+---
+
+### 🚀 Need Full Historical Backfills, Filters, or API Webhooks?
+Run the production engine on Apify (**`$5 / 1,000` leads** with **Zero-Charge Protection** — `$0` if 0 startups match):  
+👉 **[US Startup Funding Leads — SEC Form D API (Crunchbase Alternative) on Apify ↗](https://apify.com/howardkung/sec-form-d-funding-signals)**
+
+*Disclaimer: Public SEC EDGAR Data / Educational & Research Only. Not financial, legal, or investment advice.*
+</script>
+  <script>
+    const LIVE_MD_URL = 'https://raw.githubusercontent.com/howardKung/sec-form-d-funding-signals/main/LIVE_DAILY_SAMPLE.md';
+    let filings = [];
+
+    function esc(s) {
+      return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function parseSampleMarkdown(md) {
+      const updatedMatch = md.match(/\*\*Last Updated:\*\*\s*`([^`]+)`/);
+      if (updatedMatch) {
+        document.getElementById('kpiUpdated').textContent = updatedMatch[1];
+      }
+      const hitsMatch = md.match(/\*\*SEC Index Hits Scanned:\*\*\s*`([^`]+)`/);
+      if (hitsMatch) {
+        document.getElementById('kpiHits').textContent = hitsMatch[1];
+      }
+
+      const rows = [];
+      for (const line of md.split('\n')) {
+        const t = line.trim();
+        if (!t.startsWith('|') || t.includes('Company (SEC XML)') || t.includes(':---')) continue;
+        const cols = t.split('|').slice(1, -1).map((c) => c.trim());
+        if (cols.length < 10) continue;
+
+        const [, compCell, stemCell, hq, industry, stage, offering, sold, execs, filingDate] = cols;
+        const linkMatch = compCell.match(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/);
+        const companyName = linkMatch ? linkMatch[1] : compCell;
+        const secFilingUrl = linkMatch ? linkMatch[2] : 'https://www.sec.gov/edgar/searchedgar/companysearch';
+        const cleanBrandStem = stemCell.replace(/`/g, '');
+        const [hqCity = '', hqState = ''] = hq.split(',').map((x) => x.trim());
+        const totalOfferingUsd = Number(offering.replace(/[^0-9.]/g, '')) || 0;
+        const totalSoldUsd = Number(sold.replace(/[^0-9.]/g, '')) || 0;
+
+        rows.push({
+          companyName,
+          cleanBrandStem,
+          website: null,
+          hqLocation: hq,
+          hqCity,
+          hqState,
+          industryGroupType: industry,
+          inferredStage: stage,
+          offeringFmt: offering,
+          soldFmt: sold,
+          totalOfferingUsd,
+          totalSoldUsd,
+          executivesSummary: execs,
+          filingDate,
+          secFilingUrl,
+        });
+      }
+      return rows;
+    }
+
+    function getFiltered() {
+      const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+      const stg = document.getElementById('stageFilter').value;
+      const minOffer = Number(document.getElementById('minOfferFilter').value) || 0;
+      return filings.filter((f) => {
+        if (stg && f.inferredStage !== stg) return false;
+        if (f.totalOfferingUsd < minOffer) return false;
+        if (!q) return true;
+        return [
+          f.companyName,
+          f.cleanBrandStem,
+          f.hqLocation,
+          f.industryGroupType,
+          f.inferredStage,
+          f.executivesSummary,
+          f.filingDate,
+        ].join(' ').toLowerCase().includes(q);
+      });
+    }
+
+    function render() {
+      const sumOffer = filings.reduce((acc, f) => acc + (f.totalOfferingUsd || 0), 0);
+      if (sumOffer > 0) {
+        document.getElementById('kpiTotalOffering').textContent = '$' + sumOffer.toLocaleString('en-US');
+      }
+
+      const list = getFiltered();
+      const tbody = document.getElementById('filingsTableBody');
+      if (list.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;padding:28px;color:var(--dim);">No startups match your current filter.</td></tr>';
+        return;
+      }
+
+      tbody.innerHTML = list.map((f) => `
+        <tr>
+          <td>
+            <a href="${esc(f.secFilingUrl)}" target="_blank" rel="noopener" style="font-weight:600;color:var(--text);text-decoration:underline;">${esc(f.companyName)} ↗</a>
+          </td>
+          <td><code>${esc(f.cleanBrandStem)}</code></td>
+          <td class="mono" style="font-size:12.5px;">${esc(f.hqLocation)}</td>
+          <td>
+            <div><span class="tag">${esc(f.industryGroupType)}</span></div>
+            <div style="margin-top:4px;"><span class="tag tag-stage">${esc(f.inferredStage)}</span></div>
+          </td>
+          <td class="num">
+            <strong>${esc(f.offeringFmt)}</strong>
+            <div style="font-size:11.5px;color:var(--muted);">Sold: ${esc(f.soldFmt)}</div>
+          </td>
+          <td>
+            <div style="font-size:12.5px;color:var(--muted);">${esc(f.executivesSummary)}</div>
+            <div class="mono" style="font-size:11px;color:var(--dim);margin-top:3px;">Filed: ${esc(f.filingDate)}</div>
+          </td>
+        </tr>
+      `).join('');
+    }
+
+    filings = parseSampleMarkdown(document.getElementById('fallbackMarkdown').textContent);
+    render();
+
+    document.getElementById('searchInput').addEventListener('input', render);
+    document.getElementById('stageFilter').addEventListener('change', render);
+    document.getElementById('minOfferFilter').addEventListener('change', render);
+
+    document.getElementById('copyClayJsonBtn').addEventListener('click', async () => {
+      await navigator.clipboard.writeText(JSON.stringify(getFiltered(), null, 2));
+      document.getElementById('copyClayJsonBtn').textContent = 'Copied JSON!';
+      setTimeout(() => (document.getElementById('copyClayJsonBtn').textContent = 'Copy Clay/Apollo JSON'), 1800);
+    });
+
+    document.getElementById('copyCsvBtn').addEventListener('click', async () => {
+      const list = getFiltered();
+      const hdr = ['companyName','cleanBrandStem','hqCity','hqState','industryGroupType','inferredStage','totalOfferingUsd','totalSoldUsd','executivesSummary','filingDate','secFilingUrl'];
+      const csv = [hdr.join(','), ...list.map((f) => hdr.map((k) => `"${String(f[k] ?? '').replace(/"/g, '""')}"`).join(','))].join('\n');
+      await navigator.clipboard.writeText(csv);
+      document.getElementById('copyCsvBtn').textContent = 'Copied CSV!';
+      setTimeout(() => (document.getElementById('copyCsvBtn').textContent = 'Copy CSV'), 1800);
+    });
+
+    fetch(LIVE_MD_URL, { cache: 'no-store' })
+      .then((r) => (r.ok ? r.text() : Promise.reject()))
+      .then((mdText) => {
+        const parsed = parseSampleMarkdown(mdText);
+        if (parsed.length > 0) {
+          filings = parsed;
+          document.getElementById('syncIndicator').textContent = 'SOURCE: LIVE GITHUB RAW';
+          render();
+        }
+      })
+      .catch(() => {});
+  </script>
+</body>
+</html>

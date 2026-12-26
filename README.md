@@ -1,10 +1,14 @@
 # US Startup Funding Leads — SEC Form D API (Crunchbase Alternative)
 
+> 🟢 **Live Daily SEC Form D Startup Tracker ($0 Interactive Feed):** **[https://howardkung.github.io/sec-form-d-funding-signals/](https://howardkung.github.io/sec-form-d-funding-signals/)**  
+> 🧭 **SignalStack RevOps OS Unified Hub (All 6 Zero-PII Signal APIs):** **[https://howardkung.github.io/signalstack-revops-os/](https://howardkung.github.io/signalstack-revops-os/)**  
+> 🚀 **Production API & Webhooks on Apify Store:** **[apify.com/howardkung/sec-form-d-funding-signals](https://apify.com/howardkung/sec-form-d-funding-signals)** | 🛡️ **[AgentGuard Pro Kit ($49 Solo / $89 Agency)](https://howardk1.gumroad.com/l/agentguard-pro-kit)**
+
 Extract **newly funded US operating startups** directly from official **US Securities and Exchange Commission (SEC EDGAR) Form D & Form D/A XML filings** — **30–90 days before** rounds appear in Crunchbase, PitchBook, or TechCrunch.
 
 Built specifically for **Clay, Apollo, n8n, Make, AI SDR pipelines, RevOps, and B2B agencies** at **`$5 / 1,000` leads (`$0.005 / record`)** with **95%+ Clay/Apollo Disambiguation Keys**, **Pooled Investment Fund Noise Removal**, and **Zero-Charge Protection**.
 
-👉 **See Today's Real Data ($0 Live Proof):** [`LIVE_DAILY_SAMPLE.md`](./LIVE_DAILY_SAMPLE.md) *(auto-updated daily via GitHub Actions)*
+👉 **See Today's Real Data ($0 Live Proof):** [Interactive Live Tracker ↗](https://howardkung.github.io/sec-form-d-funding-signals/) or [`LIVE_DAILY_SAMPLE.md`](./LIVE_DAILY_SAMPLE.md) *(auto-updated daily via GitHub Actions)*
 
 ---
 
