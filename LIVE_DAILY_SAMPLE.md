@@ -2,22 +2,22 @@
 
 Auto-updated daily at **13:00 UTC** via GitHub Actions directly from official **SEC EDGAR Form D XML filings** (pooled hedge, VC, and private equity funds automatically excluded).
 
-- **Last Updated:** `2026-12-28 23:14:06 UTC`
-- **Scan Window:** `2026-12-14` to `2026-12-28`
-- **SEC Index Hits Scanned:** `2,933` | **Pooled Funds Excluded:** `9` | **Live Operating Startups Shown:** `10`
+- **Last Updated:** `2026-12-29 20:39:56 UTC`
+- **Scan Window:** `2026-12-15` to `2026-12-29`
+- **SEC Index Hits Scanned:** `2,898` | **Pooled Funds Excluded:** `10` | **Live Operating Startups Shown:** `10`
 
 | # | Company (SEC XML) | Clay Brand Stem | HQ Location | Industry | Stage | Offering (USD) | Sold (USD) | Key Executive(s) | Filing Date |
 | :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :---: |
-| 1 | [Sterling Walker LLC](https://www.sec.gov/Archives/edgar/data/2172241/000217224126000001/primary_doc.xml) | `Sterling Walker` | San Mateo, CA | Residential | Pre-Seed / Seed | $1,350,000 | $1,350,000 | Sandeep Sukhija (Executive Officer); Anthony Joseph Addessi (Executive Officer) | 2026-12-28 |
-| 2 | [C5R Corp.](https://www.sec.gov/Archives/edgar/data/2172235/000217223526000002/primary_doc.xml) | `C5R` | San Francisco, CA | Other Technology | Growth / Late | $58,000,000 | $55,997,479 | Ryan Smith (Executive Officer); Michael Akilian (Director) | 2026-12-28 |
-| 3 | [Substrate Biotechnologies Inc.](https://www.sec.gov/Archives/edgar/data/2172205/000217220526000001/primary_doc.xml) | `Substrate Biotechnologies` | London, X0 | Biotechnology | Growth / Late | $38,414,214 | $38,414,214 | Anna Huyghues-Despointes (Executive Officer); Oliver James Hoy (Executive Officer) | 2026-12-28 |
-| 4 | [Imaginate Games Inc.](https://www.sec.gov/Archives/edgar/data/2172175/000217217526000001/primary_doc.xml) | `Imaginate Games` | Brooklyn, NY | Other Technology | Pre-Seed / Seed | $150,000 | $100,000 | Luciano Gonzalez (Executive Officer) | 2026-12-28 |
-| 5 | [PC HWY 20-26 LLC](https://www.sec.gov/Archives/edgar/data/2172171/000217217126000001/primary_doc.xml) | `PC HWY 20-26` | Boise, ID | Commercial | Pre-Seed / Seed | $491,150 | $491,150 | John Ryden (Executive Officer); Matthew Ryden (Executive Officer) | 2026-12-28 |
-| 6 | [NV Fund 1 LLC](https://www.sec.gov/Archives/edgar/data/2172154/000217215426000001/primary_doc.xml) | `NV Fund 1` | Las Vegas, NV | Other Real Estate | Series A-B | $8,050,000 | $8,050,000 | Murali Raj Parthasarathy (Executive Officer); Robert Barnett (Executive Officer) | 2026-12-28 |
-| 7 | [Teague #4 Joint Venture](https://www.sec.gov/Archives/edgar/data/2172143/000217214326000001/primary_doc.xml) | `Teague #4 Joint Venture` | Shreveport, LA | Oil and Gas | Pre-Seed / Seed | $2,150,000 | $125,000 | Nelson & Clark Inc (Executive Officer); Robert Nelson (Executive Officer) | 2026-12-28 |
-| 8 | [ROOTS DIVERSIFIED REAL ESTATE FUND, LLC,](https://www.sec.gov/Archives/edgar/data/2172095/000217209526000001/primary_doc.xml) | `ROOTS DIVERSIFIED REAL ESTATE FUND` | Atlanta, GA | Other Real Estate | Growth / Late | $100,000,000 | $2,400,000 | Roots RE Fund Management, LLC (Director); Seed InvestCo, LLC (Director) | 2026-12-28 |
-| 9 | [Kavera GP Fund I, LLC](https://www.sec.gov/Archives/edgar/data/2172081/000217208126000001/primary_doc.xml) | `Kavera GP Fund I` | Nashville, TN | Commercial | Pre-Seed / Seed | $1,575,000 | $1,575,000 | Kyle Verhasselt (Executive Officer) | 2026-12-28 |
-| 10 | [Atlas Machina Inc.](https://www.sec.gov/Archives/edgar/data/2172070/000217207026000001/primary_doc.xml) | `Atlas Machina` | San Francisco, CA | Other Technology | Pre-Seed / Seed | $500,000 | $150,000 | James Steven Kahmann (Executive Officer); Sina Dibay (Executive Officer) | 2026-12-28 |
+| 1 | [1510 North First LP](https://www.sec.gov/Archives/edgar/data/2172423/000217242326000001/primary_doc.xml) | `1510 North First` | San Jose, CA | Residential | Series A-B | $14,335,000 | $14,335,000 | 1510 North First LLC 1510 North First LLC (Promoter); Villa Garcia, Inc. Villa Garcia, Inc. (Promoter) | 2026-12-29 |
+| 2 | [175 Main Street Investors, LLC](https://www.sec.gov/Archives/edgar/data/2172376/000217237626000002/primary_doc.xml) | `175 Main Street Investors` | Rome, GA | Other Real Estate | Series A-B | $11,680,000 | $11,680,000 | 175 Main Street Sponsors, LLC (Executive Officer); Joseph C. Holmes, III (Executive Officer) | 2026-12-29 |
+| 3 | [DuBOIS FAMILY CHICAGO Ltd LIABILITY Co](https://www.sec.gov/Archives/edgar/data/2172285/000217228526000001/primary_doc.xml) | `DuBOIS FAMILY CHICAGO Ltd LIABILITY` | New York, NY | Other | Pre-Seed / Seed | $375,000 | $50,000 | Nicholas Gordon Westrate (Executive Officer); Ryan Michael Hill (Executive Officer) | 2026-12-29 |
+| 4 | [Doghouse Labs inc](https://www.sec.gov/Archives/edgar/data/2172204/000217220426000001/primary_doc.xml) | `Doghouse` | Lewes, DE | Other Technology | Pre-Seed / Seed | $500,000 | $50,000 | Elias Bizannes (Director); Bardia Housman (Director) | 2026-12-29 |
+| 5 | [DNJ'S EB-5 Investment Fund, LP](https://www.sec.gov/Archives/edgar/data/2172163/000217216326000001/primary_doc.xml) | `DNJ'S EB-5 Investment Fund` | Floresville, TX | Other Real Estate | Series A-B | $3,200,000 | $3,200,000 | Niraj Patel (Director); Sejal Patel (Director) | 2026-12-29 |
+| 6 | [withCORI, Inc.](https://www.sec.gov/Archives/edgar/data/2172130/000217213026000001/primary_doc.xml) | `withCORI` | Boston, MA | Computers | Series A-B | $5,000,000 | $10,000 | Christopher White Jr. (Executive Officer) | 2026-12-29 |
+| 7 | [TNG Festival Investors, LP](https://www.sec.gov/Archives/edgar/data/2172069/000217206926000001/primary_doc.xml) | `TNG Festival Investors` | San Diego, CA | Commercial | Series A-B | $14,900,000 | $3,045,000 | David Trakman (Executive Officer) | 2026-12-29 |
+| 8 | [Clear Vision Holding LLC 1](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000016/primary_doc.xml) | `Clear Vision Holding LLC 1` | Atlanta, GA | Other | Growth / Late | $990,000,000,000 | $0 | Carlo Joseph (Executive Officer) | 2026-12-29 |
+| 9 | [Clear Vision Holding LLC 1](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000015/primary_doc.xml) | `Clear Vision Holding LLC 1` | Atlanta, GA | Other | Growth / Late | $500,000,000,000 | $0 | Carlo Joseph (Executive Officer) | 2026-12-29 |
+| 10 | [Clear Vision Holding LLC 1](https://www.sec.gov/Archives/edgar/data/2172037/000217203726000014/primary_doc.xml) | `Clear Vision Holding LLC 1` | Atlanta, GA | Other | Growth / Late | $250,000,000,000 | $0 | Carlo Joseph (Executive Officer) | 2026-12-29 |
 
 > **Note on Clay/Apollo Disambiguation:** Every record includes `cleanBrandStem`, `hqCity`, `hqState`, and public `executives` (`name` + `roles`) with residential street addresses and phone numbers stripped. `website` is deterministically set to `null` (never guessed) so enrichment waterfalls achieve 95%+ precision.
 
